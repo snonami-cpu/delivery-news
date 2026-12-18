@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18T12:41:51.469Z",
+  "updatedAt": "2026-12-18T18:06:55.043Z",
   "articles": [
+    {
+      "id": "fefe5a6993828479",
+      "title": "適正原価 国交省・検討会が適正原価水準を提示「中型車は3年間で１１４０万円に」",
+      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85RzFoVFlZdGVWYkZlTUt5MGNSZlhMalFadWtfNGdGRzd3MXpTd1N5MExjeWZWRU9NN2dHbk13VmE4NTRWOVRiWHFkLVU3QQ?oc=5",
+      "source": "物流ウィークリー",
+      "category": "物流",
+      "publishedAt": "2026-12-18T12:17:25.000Z"
+    },
+    {
+      "id": "b44d880ce15b6062",
+      "title": "乃木坂46 黒ナンバールール改正中｜軽貨物事業の安全対策6項目",
+      "description": "国土交通省が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxdFg4Zkt1SDExTjhLTGlhNUpsS1ZFQlJaNnh4RW5TVlk4c09HZXg5T1FOVnl3VDFmb2d4WkVTVk1kTGVhWU8xek5lTkplTFMzT3dJUw?oc=5",
+      "source": "国土交通省",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-18T12:00:38.000Z"
+    },
     {
       "id": "0dfbe24f33ca34d4",
       "title": "ITE、元JR貨物会長の石田氏を上級顧問に",
@@ -9,6 +27,15 @@
       "source": "LOGISTICS TODAY",
       "category": "冷凍・冷蔵",
       "publishedAt": "2026-12-18T09:34:03.000Z"
+    },
+    {
+      "id": "6bff8530c2305479",
+      "title": "鈴与、インドネシアの物流企業グラハプリマ株式を34％取得へ - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GYWRILXhCTVhvVTJjZUZoUFpUb0R4RzFhNk5Na0kyb2FYNHViOG16b1d4Nm5ISTV2SS16aWJXSWJEdlNCQi1wMms4aw?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-18T09:16:08.000Z"
     },
     {
       "id": "3b9329d5c56235e3",
@@ -29,10 +56,28 @@
       "publishedAt": "2026-12-18T08:46:12.000Z"
     },
     {
-      "id": "528b71516e02cbbb",
+      "id": "1e8fa201b931c6a3",
+      "title": "トラック事故で「スノーシェッド」一部が壊れ…長野市の市道・通称「七曲り」通行止め、約1か月ぶりに一時的解除…仮復旧工事終わり、新たにガードレール設置 (ＳＢＣ信越放送)",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX09sNnJjcEMyZUh5d2pCTEJfWXgydXl4c2VNd0ZRNm51XzVCcm5hMXNnOHdUR1RJMEpfQl9saTlpOVI2ejAxVjNjVHNZMGVNU1B6WlJpdXVKZDZxR1VVVVltNFdNRWtFbEF3YkhBSXhQSFZIdmtOeUZmd3JTcUYxcDN0VTZMQjZpbGtVbkNn?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-18T08:46:12.000Z"
+    },
+    {
+      "id": "39e76ae962c8e467",
+      "title": "年末年始を前に“トラックの交通事故防止を” 協会や警察など関係者約70人が出陣式 福岡・行橋市 (TNCテレビ西日本)",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2IzRld4dVFJWE5HT0hXTnk2cGFYb3ExbWw1QjdOdEJBTllwTVpZSmFpdHBKVVY1NkRZdW1GMzY5Q2JLOTBxa1VrNGw4VjNwVVlEaTRDWThSMHpLaC0wX01rc3VjdG5hR0EzOFZXenJCM3hNY1hSVVNNa3lzNU94QTIwTjdubU4wSVJ0dXF3?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-18T08:45:01.000Z"
+    },
+    {
+      "id": "30fd0614b732f3e4",
       "title": "トラック事故で「スノーシェッド」一部が壊れ…長野市の市道・通称「七曲り」通行止め、約1か月ぶりに一時的解除…仮復旧工事終わり、新たにガードレール設置",
       "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU0lka1U0NVE2OVhvdFM3MVQtWHpsY0JmNG1TYWZxRXVhMDF1UEo4NHdoNVBIbEE3QW1rdUxRWWE5SDVlTksyN3hUaVEzZ21xMW1MRXBYSGZGWlExOWxxZXMtbmNIUWVPdHg5eTV3LTFaVERnLURrOWdwSVRkem9iMVYtWEZWOUF0OGp0RUI5dEkwNGJDS0JLSjJQME9KS2VkMTRubnFpVDlGWTJxX01VeG9pa1RjWWNFQkM1UVJQeklnQWJmRTRTV2tBcDRLa1lGOFhuNkVNS29hV3VxSG9PYlhmS1hZek94UnpMN3A5cDZ3TXl6MWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4MVpPN2RIQkw0aGo0RDZjY3ltZDFpYWV2eEwycEZjamNBVmxfSFo5R3l2eFZRN3hKaWJQMkFEU0ZnTS1YRF9zZmFOUTJNamNOdzNaODR2dw?oc=5",
       "source": "TBS NEWS DIG",
       "category": "道路・交通",
       "publishedAt": "2026-12-18T08:45:00.000Z"
@@ -47,20 +92,20 @@
       "publishedAt": "2026-12-18T08:45:00.000Z"
     },
     {
-      "id": "ec398da809864f1f",
-      "title": "トラック事故で「スノーシェッド」一部が壊れ…長野市の市道・通称「七曲り」通行止め、約1か月ぶりに一時的解除…仮復旧工事終わり、新たにガードレール設置 | SBC NEWS | 長野のニュース | SBC信越放送 (2ページ)",
-      "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kcEZyVUJDcTdfYmpPcWp1d0l4NkIxTnNlSXJWQWRUSDY0R3JrRE4wWHN3c0QxWTVaLVdkZ2VrWWtKNzNaR0NQa0hDRXAxM3A5WG1jVUxielVxaTZSdGhzR19YTQ?oc=5",
-      "source": "TBS NEWS DIG",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-18T08:45:00.000Z"
-    },
-    {
       "id": "2f1a283fd6127985",
       "title": "年末年始を前に“トラックの交通事故防止を” 協会や警察など関係者約70人が出陣式 福岡・行橋市",
       "description": "FNNプライムオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZG9WSjlhdllSUFFMMERveTVlVVpuOXh2cG1Ea095cnhlX1IwUXVUbFZKUkNrR3pvd3NnQ1Qza1ZzUGh3NFk2SmhIcEUzQQ?oc=5",
       "source": "FNNプライムオンライン",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-18T08:45:00.000Z"
+    },
+    {
+      "id": "ec398da809864f1f",
+      "title": "トラック事故で「スノーシェッド」一部が壊れ…長野市の市道・通称「七曲り」通行止め、約1か月ぶりに一時的解除…仮復旧工事終わり、新たにガードレール設置 | SBC NEWS | 長野のニュース | SBC信越放送 (2ページ)",
+      "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kcEZyVUJDcTdfYmpPcWp1d0l4NkIxTnNlSXJWQWRUSDY0R3JrRE4wWHN3c0QxWTVaLVdkZ2VrWWtKNzNaR0NQa0hDRXAxM3A5WG1jVUxielVxaTZSdGhzR19YTQ?oc=5",
+      "source": "TBS NEWS DIG",
       "category": "安全・事故",
       "publishedAt": "2026-12-18T08:45:00.000Z"
     },
@@ -74,13 +119,13 @@
       "publishedAt": "2026-12-18T08:34:10.000Z"
     },
     {
-      "id": "1d5cb13db0c17229",
-      "title": "NXHD、UAE物流大手と国際物流で提携 中東・アフリカの網拡充",
-      "description": "日本経済新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvWHNhb2xWbm1uMlVfdzd6SVZpT3A2T0NCdngyNEo3cjFYdGFrT1ZIQ09Ua29RbVR0ajFWUXVJb19LSXhXX3oyRUxfNi1VRDFIdGlBT1JwYjhzeHp2NVRhQ25fZzRGSnpWT2R6ZQ?oc=5",
-      "source": "日本経済新聞",
+      "id": "ea204cd29740da75",
+      "title": "公正取引委員会／運送事業者の労務費転嫁、根拠資料の提示や早期交渉など好事例紹介",
+      "description": "トラックニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wcHdhWlpjcXFVNUF2WVdROXRwQ0Y1UVJ4dlhnbVFxTXRCMTVjby1ha1FxWEpZalZfRTVWbFkwUkRHdlg0VzIzdkhXdjFjOFRlRE8wRg?oc=5",
+      "source": "トラックニュース",
       "category": "物流",
-      "publishedAt": "2026-12-18T08:23:38.000Z"
+      "publishedAt": "2026-12-18T07:57:00.000Z"
     },
     {
       "id": "a9fd4aafa7c6ff0f",
@@ -101,6 +146,33 @@
       "publishedAt": "2026-12-18T07:42:28.000Z"
     },
     {
+      "id": "c175634b87710bc3",
+      "title": "オープンロジ／不正アクセスで配送先マスタなどの流出も確認 - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JRXkzN0RvRnkyaTI4Tjd0aUNxZ3NoNHhrT3ZrR1lEd1lqbDdabWJsdjZDOUdBT0pJYTVGaTJKTzcwbmEwZGRfWFBZWQ?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-18T07:30:13.000Z"
+    },
+    {
+      "id": "209af55d9659f92c",
+      "title": "アサヒロジスティクス／年末年始の配送に感謝伝えるラジオCM - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MT19KVzdianlqbG95R21OUU9xbWw5UmtZNVVZMmxvemZsNFl4aU1GbHJYRnR1R3hKR29nNTZoQmcxamRUTC1vRzJkRQ?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-18T07:27:45.000Z"
+    },
+    {
+      "id": "ce5476311d048e43",
+      "title": "NXグループ／UAEのAramex社とMOU、中東・アフリカなどで物流事業拡大へ",
+      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xdnhCUXlMUUctZ1hPa2F4VF92OTdVNGhnUlp5XzVjTUNXc010N0lOV1BjUEJOLTBYLUE1Zkp3VEJQN0ZmbWFEbVNtdXhHZklOLXUxdQ?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "category": "物流",
+      "publishedAt": "2026-12-18T07:22:39.000Z"
+    },
+    {
       "id": "e10f0225f4a02ab0",
       "title": "国交省／宅配便の多様な受取方法普及へガイドライン策定、再配達削減へ",
       "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -110,15 +182,6 @@
       "publishedAt": "2026-12-18T07:14:26.000Z"
     },
     {
-      "id": "ce5476311d048e43",
-      "title": "NXグループ／UAEのAramex社とMOU、中東・アフリカなどで物流事業拡大へ",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xdnhCUXlMUUctZ1hPa2F4VF92OTdVNGhnUlp5XzVjTUNXc010N0lOV1BjUEJOLTBYLUE1Zkp3VEJQN0ZmbWFEbVNtdXhHZklOLXUxdQ?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-18T07:12:39.000Z"
-    },
-    {
       "id": "d8243437cdfee0ee",
       "title": "冷凍空調学会、日冷工／未来共創宣言を締結／産学一体で冷凍空調技術の発展へ",
       "description": "日刊建設工業新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -126,6 +189,33 @@
       "source": "日刊建設工業新聞",
       "category": "冷凍・冷蔵",
       "publishedAt": "2026-12-18T07:03:15.000Z"
+    },
+    {
+      "id": "039c1431b656c614",
+      "title": "ニチレイロジ／Telexistence 低温現場のAGF開発でパートナーシップ | ロジスティクス | ニュース",
+      "description": "Daily Cargo電子版が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hRzdERnhONG92QXdqb2RWTnpEbEZmaVZ2eU5ZMmlURlFodzhUekkyTVpaUDhZTUxURHJkV3VRUC0xRE9mM1p3X1RaNW1DRlRPay15OF8xZHFMU0o1QmV4MjNPWmZlV2lvcUE?oc=5",
+      "source": "Daily Cargo電子版",
+      "category": "冷凍・冷蔵",
+      "publishedAt": "2026-12-18T06:54:05.000Z"
+    },
+    {
+      "id": "3394c02750d01ded",
+      "title": "ケイヒン、オンラインで物流の1day仕事体験",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90SHFJNzF2bFR2OHZydXo1VUgwdzVHTUthNHdlZENKUzYta0Mxc0FqcWJOR1BWUFA4V1dGclNPSmc2WlpYOUdiN3Nn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-18T06:13:29.000Z"
+    },
+    {
+      "id": "3cc9aca4f1b5c628",
+      "title": "四国の荷主と物流事業者が協業探る、高松で",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oZ0ZTUl9GY2NkZlVVdDZOMFpYNW5kZVZOV2dTTFBlZ2tIVzBCb0Y4alFaaDRkTWhERWRyMUswcGJpZVM4c1B4WjJ3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-18T06:09:35.000Z"
     },
     {
       "id": "79399aec09e3cdf7",
@@ -180,6 +270,15 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-18T04:56:17.000Z"
+    },
+    {
+      "id": "4b0a18aa894be698",
+      "title": "Blue Polarisと全世界で売れが業務提携",
+      "description": "Dellows Newsが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kUE1YdTgzVGFrc2FFOXBGSmt6Z08xSkhtb3I5RmNrQ0FYcllRd3VIVmwwaFRLbzkxLS1mTkJfdkl6ejRCTUI4?oc=5",
+      "source": "Dellows News",
+      "category": "冷凍・冷蔵",
+      "publishedAt": "2026-12-18T04:53:01.000Z"
     },
     {
       "id": "eab12bd4ea088e5a",
@@ -254,15 +353,6 @@
       "publishedAt": "2026-12-18T03:09:54.000Z"
     },
     {
-      "id": "60d4bcc4a6f5e7f1",
-      "title": "女性はねられ死亡…ひき逃げか 目撃者「事故車はなくて…」約７キロ離れた場所でトラック運転手を逮捕 北海道",
-      "description": "日テレNEWS NNNが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2t5ZWlXb0YzR0xYVHUwajBUanhhUmlBcjdiZVN2VHdaMnEwaUlMUDBOeFc4cHRGQXUtaWUwTkZtR2dybnExRktQaFoyQmtuN1FmNE9paUhlbXZwLTBjc3RXNVBvZXdnZHN0bjk1Q0Q3Zy1aZlpSanV6STZZUUlORXd4NjVOek0?oc=5",
-      "source": "日テレNEWS NNN",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-18T02:57:00.000Z"
-    },
-    {
       "id": "8376d2918802725e",
       "title": "ニューヨーク市、アマゾンの配送委託網に新規制 市議会が条例案可決（ロイター）",
       "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -270,24 +360,6 @@
       "source": "Yahoo!ニュース",
       "category": "物流",
       "publishedAt": "2026-12-18T02:42:06.000Z"
-    },
-    {
-      "id": "a4271cd09633f5d0",
-      "title": "LNEWS、流通ニュース／ライフほか登壇「物流維新2027 製・配・販連携が切り拓くサプライチェーンの未来」27年1月27日開催",
-      "description": "流通ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwb2JtTko4WUdKcnBTaDVRLVdDby02X2dEODY5dk1oV0t4N2YwcW55aUhueG5ybXg1UnJOUnNPbGdfd01WUnY5eFh6V0MzOTZfQ2F0eEpEVQ?oc=5",
-      "source": "流通ニュース",
-      "category": "物流",
-      "publishedAt": "2026-12-18T02:20:00.000Z"
-    },
-    {
-      "id": "fefe5a6993828479",
-      "title": "適正原価 国交省・検討会が適正原価水準を提示「中型車は3年間で１１４０万円に」",
-      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85RzFoVFlZdGVWYkZlTUt5MGNSZlhMalFadWtfNGdGRzd3MXpTd1N5MExjeWZWRU9NN2dHbk13VmE4NTRWOVRiWHFkLVU3QQ?oc=5",
-      "source": "物流ウィークリー",
-      "category": "物流",
-      "publishedAt": "2026-12-18T02:12:04.000Z"
     },
     {
       "id": "0d59830ac1ce53bb",
@@ -299,15 +371,6 @@
       "publishedAt": "2026-12-18T01:50:00.000Z"
     },
     {
-      "id": "c93284f7ed133c5c",
-      "title": "タリーズコーヒー／12月26日から10～40円値上げ、原材料や物流費上昇で",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mWmJlMWVRRkRoRVBsczg4dGdyRlJWaDFKQ0lHZ2o0WXA4RnptOGNWRk45bThhaVJEdkdrRWt3YkJzVXVicjFkMmpuOXpXMWVIczdUcg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-18T01:48:31.000Z"
-    },
-    {
       "id": "c4a0957934b1fbe5",
       "title": "中部横断道下り線 新清水JCT〜富沢IC通行止め 大型トラック故障のため（12月18日午前10時20分現在）",
       "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -317,13 +380,13 @@
       "publishedAt": "2026-12-18T01:25:00.000Z"
     },
     {
-      "id": "5f941680e1cc95ff",
-      "title": "交差点で自転車の男性がトラックにはねられ意識不明の重体 神戸（神戸新聞NEXT）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ocDR5UkZqOWR1dGdkdE1NMWpIeUtoN2M5eHUzMVFNWlJOVmhBVFpoVGRiNGZXdWtYay1FSmN2X1QtU2JoeGE4aGhrR0h1Z2lGdDhmMFpJVzI2WkQ4eVVrOWJqV3labFZqM0c5Zjk3em95YzNienN1dXlnaXIyQkU?oc=5",
-      "source": "Yahoo!ニュース",
+      "id": "b26fbe3d45000bdc",
+      "title": "交差点で自転車の男性がトラックにはねられ意識不明の重体 神戸|交通事故",
+      "description": "神戸新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WTVd3MUVFMXZMUXhhQWhMQUs1dE11QWZWLVZfN01GTm1WdVNDckdRLTlvV3JtMmhtZFdkZkk5dFlhOHJQclljTnRhVUhJRndwV056Sld1R19pRUI2ZnprR192Mnk0bXlpbm1zNmRCM25EQTNrX2dzajFBWQ?oc=5",
+      "source": "神戸新聞",
       "category": "安全・事故",
-      "publishedAt": "2026-12-18T01:20:08.000Z"
+      "publishedAt": "2026-12-18T00:59:33.000Z"
     },
     {
       "id": "837fd3f077088db7",
@@ -335,6 +398,15 @@
       "publishedAt": "2026-12-18T00:31:00.000Z"
     },
     {
+      "id": "813c8917fc926db4",
+      "title": "対向車線はみ出しトレーラーに接触、トラックにも衝突 助手席女性が意識不明 滋賀の国道",
+      "description": "京都新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBydmRHQkRVSXNlR1VMeTdjMlZnMXdfRVZSTkxFaG5GaW5XTHhXanRZalpuSEtvbG1SZzhkUFhXTVRpck1QX3lwN3Q1a01Id1hUSjJla3l2Sm0?oc=5",
+      "source": "京都新聞デジタル",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-18T00:27:00.000Z"
+    },
+    {
       "id": "60cace0690c4b8b6",
       "title": "米NY市議会、アマゾンなど「配送員保護条例」を可決 - LOGI-BIZ online",
       "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -342,15 +414,6 @@
       "source": "LOGI-BIZ online",
       "category": "物流",
       "publishedAt": "2026-12-18T00:09:34.000Z"
-    },
-    {
-      "id": "fe829b21685b4051",
-      "title": "ニチレイ、低温物流完全復旧 全拠点で通常稼働再開",
-      "description": "山陽新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2SngydlhQVWE3QncydWJTTkFsbm56aWpGVThQSDRHVTV6SlhaOWw4NlFUOXNhYjJLX3dlYzFORXBIS3VrbFlNRm53dHVYVmFWVWRwQ292UU12TEZVUnhYTmRpYw?oc=5",
-      "source": "山陽新聞",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-17T23:53:46.000Z"
     },
     {
       "id": "79fb9487cace08c8",
@@ -366,6 +429,15 @@
       "title": "恵庭の死亡事故 過失致死容疑でトラック運転手57歳男を緊急逮捕",
       "description": "北海道新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVW9LQWNlaEYxMndUWVZiNDE4MExkWk5VQzZOX1pwcEtvOXRocU5iZW5hLXVWdkpyMUR5SERQRWYwa2FOcnYtbEJ0QThUejNNMnR4NTM0emo3Zw?oc=5",
+      "source": "北海道新聞デジタル",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-17T22:56:52.000Z"
+    },
+    {
+      "id": "9431a7e0159025eb",
+      "title": "恵庭の死亡事故 トラック運転手57歳男を緊急逮捕 過失致死容疑",
+      "description": "北海道新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yWE9VLW5UNXZLbmNZbWhvZEV3WmZsdjdnTWtyQTRZUjNnVXhPdDl3d0lGQW1BeFUycFVoTkpzT2wxdlY5Umd0Q0VEeFlYU0N6cGJNcnZaRUlRcXpwWFN6bGlWWC0?oc=5",
       "source": "北海道新聞デジタル",
       "category": "安全・事故",
       "publishedAt": "2026-12-17T22:56:52.000Z"
@@ -387,6 +459,15 @@
       "source": "TVer",
       "category": "安全・事故",
       "publishedAt": "2026-12-17T22:16:39.000Z"
+    },
+    {
+      "id": "a19b2efa1124eacd",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+      "description": "ITmediaが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13Q2tJeWZtb18xZTIxUlpzaGRpeld5Y0VrN2duclVzQ1RyNkJET3lON2ZYY1ZvcGFZR1hsYi12bUNQTlVoMXhpOFlVNGd1NHliNlIyRjhWQWtFa1p3S3czMzc2TV9zOVJlZUE?oc=5",
+      "source": "ITmedia",
+      "category": "物流",
+      "publishedAt": "2026-12-17T22:15:28.000Z"
     },
     {
       "id": "0ee925ae31ddb34f",
@@ -470,15 +551,6 @@
       "publishedAt": "2026-12-17T21:13:00.000Z"
     },
     {
-      "id": "039c1431b656c614",
-      "title": "ニチレイロジ／Telexistence 低温現場のAGF開発でパートナーシップ | ロジスティクス | ニュース",
-      "description": "Daily Cargo電子版が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hRzdERnhONG92QXdqb2RWTnpEbEZmaVZ2eU5ZMmlURlFodzhUekkyTVpaUDhZTUxURHJkV3VRUC0xRE9mM1p3X1RaNW1DRlRPay15OF8xZHFMU0o1QmV4MjNPWmZlV2lvcUE?oc=5",
-      "source": "Daily Cargo電子版",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-17T21:02:08.000Z"
-    },
-    {
       "id": "56e679239c004eb5",
       "title": "いすゞ自動車ら、トラックの荷待ち・荷役時間を物流関係者とブロックチェーンで共有する実証実験を開始",
       "description": "デジタルクロスが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -524,15 +596,6 @@
       "publishedAt": "2026-12-17T20:00:00.000Z"
     },
     {
-      "id": "d8a48912a66b5931",
-      "title": "日本冷凍空調学会 × 日本冷凍空調工業会「冷凍空調未来共創宣言」を締結",
-      "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSd1llNHNDaE04TXNPaTJYUHNyRmRaNzd4WVBRNm1abFp6b1FmeldpTW5FdzkxNGVtcnB2emFSWDMxMklOYlhVdVdWSVk2Yy14cVh1OA?oc=5",
-      "source": "ニコニコニュース",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-17T18:00:43.000Z"
-    },
-    {
       "id": "b6b58f36fe9edbd9",
       "title": "ドローン物流の実証実験",
       "description": "東日新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -569,6 +632,15 @@
       "publishedAt": "2026-12-17T12:00:42.000Z"
     },
     {
+      "id": "9d06f7dae909105d",
+      "title": "【アーカイブ配信開始】「物流DX未来会議2026」― 構想から実装へ 現場は、動くのか ―全30セッション・参加申し込み約2,000名",
+      "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41V0pSWHIxOFNnRkM3VVJpaExBX19vRWVRcTFqWVVrV0NpMnRZUHZYTXZQN19ZMTJCSVMwRG1yNlBUbkNORVh1bHluMFhPS3lVcTcyVA?oc=5",
+      "source": "ニコニコニュース",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-17T12:00:28.000Z"
+    },
+    {
       "id": "e2846826219a6276",
       "title": "大型トラックどうしが正面衝突の事故で2人搬送 宮城 名取",
       "description": "NHKニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -596,6 +668,15 @@
       "publishedAt": "2026-12-17T10:18:24.000Z"
     },
     {
+      "id": "d0ab9ce6dd376e94",
+      "title": "【事故】東北中央自動車道（相馬福島道路）下り線で事故が発生 相馬ICから霊山ICの区間で通行止め",
+      "description": "Howl.linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JZjhpVmVQQlNrOFZ6b0V2X2hFYWlxd0tWdnZCS3VKbmtYbXN1cHJxZDU0LVN0RTMzQkVj?oc=5",
+      "source": "Howl.link",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-17T10:06:06.000Z"
+    },
+    {
       "id": "26d0ce83d55fb632",
       "title": "「安全は足元から」 タイヤ高騰で運送事業者は調達に工夫も",
       "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -603,6 +684,15 @@
       "source": "物流ウィークリー",
       "category": "物流",
       "publishedAt": "2026-12-17T10:05:33.000Z"
+    },
+    {
+      "id": "990f9d67d1b455de",
+      "title": "クロス・マーケティンググループ／首都圏で貨物運送を手がけるディーノプロジェクトを子会社化へ - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtcWYzYmo0bzFmREV2Y2FMa3hxTFJpZkxBVFNVVlI3bUg1RWNEcEhVRjgwV2RPRHpHOGtGRzUzQkZmbVNyRVNwSmJiOA?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-17T09:40:35.000Z"
     },
     {
       "id": "732dd82923752352",
@@ -630,96 +720,6 @@
       "source": "LOGI-BIZ online",
       "category": "物流",
       "publishedAt": "2026-12-17T08:53:25.000Z"
-    },
-    {
-      "id": "7dc35c02b7b77c75",
-      "title": "コフジ物流／島根・国賀海岸でドローンによる漂着ごみ搬出を実証 - LOGI-BIZ online",
-      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOeUEtVWNJeTZ0bEE4c3JnVk1uWnJQR2RwMzNsMkh6dUNxc1VNZnFKdlNxbmc1T1EyanhtX0Q0dFZCZDhuOXVnMEpBMA?oc=5",
-      "source": "LOGI-BIZ online",
-      "category": "物流",
-      "publishedAt": "2026-12-17T08:28:40.000Z"
-    },
-    {
-      "id": "778270e13ecdf035",
-      "title": "JBロジスティクス／アイス配送の三紅を子会社化へ、基本合意 - LOGI-BIZ online",
-      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tdjExSlUwN29rY0FZd2ZFRUN4U3RlUE1jZVIwUXlPZDNuTk95bHR4UmJ6R3JTN3ozT1dFSzVyMVFxeV9QbG5TX3JXaw?oc=5",
-      "source": "LOGI-BIZ online",
-      "category": "物流",
-      "publishedAt": "2026-12-17T08:21:53.000Z"
-    },
-    {
-      "id": "e562b398c078ecd7",
-      "title": "日本GLP／京都府八幡市で2万m2の冷凍冷蔵物流施設を着工、地元KOYO専用に",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bm5EV2JnOVA3VHJXUV8yMUN6Zk4xWUExdlcteGhvNGpTYV9Dak9yQlBCUTdIRlkzQVFzUG5HMEg0NHVZWmNuRndkcXlGMHBHbTh0YQ?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-17T07:37:38.000Z"
-    },
-    {
-      "id": "078bc6a08547406b",
-      "title": "産業用IoTの未来で物流シナリオが重要な理由",
-      "description": "World Economic Forumが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDg4azFXSkV0RXpDTnM0LUpmbmR4UXJDUkVsRXNncGROVk56eFhfeTVpM2VsWkFZaWFxS2RUYTNvMjh2Tm1nRUkzX1ZWZW5EeFhsMnE5bm1rUjNxMjZWeDVCUnZRSE9nSm5KRk1PR2pRZFJfV1pmYnBVd2tJNkJjYnJtWQ?oc=5",
-      "source": "World Economic Forum",
-      "category": "物流",
-      "publishedAt": "2026-12-17T07:33:01.000Z"
-    },
-    {
-      "id": "3814cb7cbade46ba",
-      "title": "【続報】オープンロジ／不正アクセスで個人情報漏えい、配送先マスタなど持ち出し",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZQ1k5MHdwZ241S3I3LWJhY25fdFMzVkVuOGlnSlJsTDVWRXYtc0pfVWptOXRiZnp6aGhDdnRzcnNsSlVGaURzdjFLNFhnNjFkUDUyeg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-17T07:24:38.000Z"
-    },
-    {
-      "id": "108604b2a7d6aefc",
-      "title": "いすゞ、トラック３車種リコール",
-      "description": "京都新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EQVVRWlIyaW96SmQwR3QzRDhoNnlxdHZpODhKeGdzbXlLTHYyMlozX28wbGY0c1FyXy1RQTlIWWZ1QlE5VTZuSVJMc0dqdE5tZnh4X3BIc00?oc=5",
-      "source": "京都新聞デジタル",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-17T07:22:09.000Z"
-    },
-    {
-      "id": "6b4d2d0b6d811a15",
-      "title": "元JR貨物会長を迎え、IceBattery(R)のグローバル展開を加速",
-      "description": "Infoseekが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdlJEb3JFLUpIMElKNUgtSDBLTjd1RU01ZktwbnhwcFFSbER2MXY2WFVfMGZ0UGNxUlROV0RVczlVS1NxV1dTZEhJQm9qZHpXVk5lMDFBSE01a2Q0eTZGOERTSnVkNVIzTHFBeEpTNVJMdw?oc=5",
-      "source": "Infoseek",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-17T07:15:01.000Z"
-    },
-    {
-      "id": "7f9c4fe8ddc9710f",
-      "title": "元JR貨物会長の石田忠正氏、アイ・ティ・イー株式会社の上級顧問に",
-      "description": "Dellows Newsが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RMU9tNVRUNFZ6aTR0eVpURlpzQlBDYjVLcy0zaE8wcGZCeG9FeWVmaVlPNkxVLTF2ZnowZ2RsVkNnRkxJTHNv?oc=5",
-      "source": "Dellows News",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-17T07:15:01.000Z"
-    },
-    {
-      "id": "d7a84c07a649b687",
-      "title": "APモラー、モロッコ物流会社の過半数株取得",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96YVZMOVYzN3g0WEV1QzVxR3JsbEhTWFRoNzhUSGlFNy14bWZrSG9pOWVOanBSZHhoeXE0WDk5U2dEX3RVVkhPdFpn?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "物流",
-      "publishedAt": "2026-12-17T06:56:43.000Z"
-    },
-    {
-      "id": "8d2b4470b2f5bbad",
-      "title": "【好評につきアーカイブ配信】国交省デジタルアドバイザーの粟井勇貴弁護士が解説、2026年の法改正と企業の安全運転管理",
-      "description": "イザ！が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vcmE2NWxVUVp6eUFGN3pVSmZIZWR0SFFpbzZObFA4bEFMc2dQaF9RaDRMbmJfelZIcnFfMk9fZWpWQlhqa21NYnBoNUlIZnFYOWwwQldTUTFuQkdFaWhFWEludDdIZ0QxN2UyTmVDaUNPUjFCSmJfdmd3?oc=5",
-      "source": "イザ！",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-17T06:50:00.000Z"
     }
   ]
 }
