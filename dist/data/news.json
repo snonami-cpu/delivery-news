@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18T18:06:55.043Z",
+  "updatedAt": "2026-12-18T21:57:31.939Z",
   "articles": [
+    {
+      "id": "039d222984df6ede",
+      "title": "軽トラを買うなら「荷台の広さ」で選びたいです。ところが、ハイゼットもキャリイも「1940mm×1410mm」…メーカーが違っても荷台寸法がほぼ同じなのはなぜでしょうか？",
+      "description": "UQライフが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTZaUFlKMU1TSWpRdHVRY2xuS2JrRWNKaTJQc1RIeTZ5UU9td2dLZy1oXzBjN1YzWG5BS0RualJhS3FRMTdOVjUxQ2FSaUo4RmxqOW9YemlibDVuWTlFaHZoVGpSa3BrNGNTeVVNQ3NNUWprM1h5SzNzbnFIeGlDaw?oc=5",
+      "source": "UQライフ",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-18T20:58:21.000Z"
+    },
+    {
+      "id": "f55debfd78fc1a3a",
+      "title": "物流が抱える課題と対策 やさしい経済学まとめ読み",
+      "description": "日本経済新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LczZTd1hSU0xua0NFcElraG82eF84amthT2pLS1ZpZ0NSV2ZPSmdPdFJOY3VWOW5RbzAycklOOHlwZE9ic1A5TENoSEctVWNycXU5V2h1Ry1nc2ZwM0J4Wm1JbzZzUGF1WjBWWQ?oc=5",
+      "source": "日本経済新聞",
+      "category": "物流",
+      "publishedAt": "2026-12-18T20:00:00.000Z"
+    },
     {
       "id": "fefe5a6993828479",
       "title": "適正原価 国交省・検討会が適正原価水準を提示「中型車は3年間で１１４０万円に」",
@@ -18,6 +36,15 @@
       "source": "国土交通省",
       "category": "法令・行政",
       "publishedAt": "2026-12-18T12:00:38.000Z"
+    },
+    {
+      "id": "e10f0225f4a02ab0",
+      "title": "国交省／宅配便の多様な受取方法普及へガイドライン策定、再配達削減へ",
+      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WckR5UldKa19iU1c1TVpQYWJrNmVObkRlLUs5MHFUZkVrVnJKRUNEampHbUdpZ2sxYUw1QUZYTnVEekVQYXVTSWRmTnlXSm8waEFuYQ?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-18T11:15:25.000Z"
     },
     {
       "id": "0dfbe24f33ca34d4",
@@ -74,10 +101,10 @@
       "publishedAt": "2026-12-18T08:45:01.000Z"
     },
     {
-      "id": "30fd0614b732f3e4",
+      "id": "528b71516e02cbbb",
       "title": "トラック事故で「スノーシェッド」一部が壊れ…長野市の市道・通称「七曲り」通行止め、約1か月ぶりに一時的解除…仮復旧工事終わり、新たにガードレール設置",
       "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4MVpPN2RIQkw0aGo0RDZjY3ltZDFpYWV2eEwycEZjamNBVmxfSFo5R3l2eFZRN3hKaWJQMkFEU0ZnTS1YRF9zZmFOUTJNamNOdzNaODR2dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU0lka1U0NVE2OVhvdFM3MVQtWHpsY0JmNG1TYWZxRXVhMDF1UEo4NHdoNVBIbEE3QW1rdUxRWWE5SDVlTksyN3hUaVEzZ21xMW1MRXBYSGZGWlExOWxxZXMtbmNIUWVPdHg5eTV3LTFaVERnLURrOWdwSVRkem9iMVYtWEZWOUF0OGp0RUI5dEkwNGJDS0JLSjJQME9KS2VkMTRubnFpVDlGWTJxX01VeG9pa1RjWWNFQkM1UVJQeklnQWJmRTRTV2tBcDRLa1lGOFhuNkVNS29hV3VxSG9PYlhmS1hZek94UnpMN3A5cDZ3TXl6MWc?oc=5",
       "source": "TBS NEWS DIG",
       "category": "道路・交通",
       "publishedAt": "2026-12-18T08:45:00.000Z"
@@ -173,15 +200,6 @@
       "publishedAt": "2026-12-18T07:22:39.000Z"
     },
     {
-      "id": "e10f0225f4a02ab0",
-      "title": "国交省／宅配便の多様な受取方法普及へガイドライン策定、再配達削減へ",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WckR5UldKa19iU1c1TVpQYWJrNmVObkRlLUs5MHFUZkVrVnJKRUNEampHbUdpZ2sxYUw1QUZYTnVEekVQYXVTSWRmTnlXSm8waEFuYQ?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-18T07:14:26.000Z"
-    },
-    {
       "id": "d8243437cdfee0ee",
       "title": "冷凍空調学会、日冷工／未来共創宣言を締結／産学一体で冷凍空調技術の発展へ",
       "description": "日刊建設工業新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -272,24 +290,6 @@
       "publishedAt": "2026-12-18T04:56:17.000Z"
     },
     {
-      "id": "4b0a18aa894be698",
-      "title": "Blue Polarisと全世界で売れが業務提携",
-      "description": "Dellows Newsが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kUE1YdTgzVGFrc2FFOXBGSmt6Z08xSkhtb3I5RmNrQ0FYcllRd3VIVmwwaFRLbzkxLS1mTkJfdkl6ejRCTUI4?oc=5",
-      "source": "Dellows News",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-18T04:53:01.000Z"
-    },
-    {
-      "id": "eab12bd4ea088e5a",
-      "title": "コフジ物流、「DJI FlyCart 100」で崖下の漂着ごみ搬出を実証 高低差約43mの区間を2往復",
-      "description": "ドローンジャーナルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CZFhuZ3Q1azJvRTl2TE9GUV9iQ0JqZWthMGFPNlBsQzZFWjA0anNTRC1TVWtFbVhBRmdYVDNvbDQ2b0E0LWw5Q2NsejdQQTV0R2V0U3JYblNlbWpuSG5lU2R0MDg2QTQ4M0E?oc=5",
-      "source": "ドローンジャーナル",
-      "category": "物流",
-      "publishedAt": "2026-12-18T04:52:45.000Z"
-    },
-    {
       "id": "adaab8f2c46994af",
       "title": "TRC／平和島自動運転協議会、新たに三和シヤッターなど6社が参画",
       "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -306,6 +306,15 @@
       "source": "LOGISTICS TODAY",
       "category": "物流",
       "publishedAt": "2026-12-18T03:53:22.000Z"
+    },
+    {
+      "id": "28934f8dbb0c0c77",
+      "title": "NY市議会、アマゾンの配送委託規制案可決",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lT3dZMVUtbDVMX09GeGo0Q2VoWnVVWTV2czdQT0R0RGRwa09YRG5UaWtkR1BIdkNuUkpIUG04SnF4bUpnWlEyQU5R?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-18T03:44:09.000Z"
     },
     {
       "id": "54332cb423574525",
@@ -414,6 +423,15 @@
       "source": "LOGI-BIZ online",
       "category": "物流",
       "publishedAt": "2026-12-18T00:09:34.000Z"
+    },
+    {
+      "id": "fe829b21685b4051",
+      "title": "ニチレイ、低温物流完全復旧 全拠点で通常稼働再開",
+      "description": "山陽新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2SngydlhQVWE3QncydWJTTkFsbm56aWpGVThQSDRHVTV6SlhaOWw4NlFUOXNhYjJLX3dlYzFORXBIS3VrbFlNRm53dHVYVmFWVWRwQ292UU12TEZVUnhYTmRpYw?oc=5",
+      "source": "山陽新聞",
+      "category": "冷凍・冷蔵",
+      "publishedAt": "2026-12-17T23:53:46.000Z"
     },
     {
       "id": "79fb9487cace08c8",
@@ -596,6 +614,15 @@
       "publishedAt": "2026-12-17T20:00:00.000Z"
     },
     {
+      "id": "b71d729c8dd8f487",
+      "title": "共同配送で卸の物流コスト削減 岡山大病院/岡山市立市民病院、対象施設増も | 日刊薬業 - 医薬品産業の総合情報サイト",
+      "description": "日刊薬業が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sMGtiRV9vQkNvZ0FuLU1faUhuMzhoOHo0eG85alBHVDVPYzFDU1RGYXBwTmc1Zk5xVEJZYlBIMmEzZzR4TFQxZA?oc=5",
+      "source": "日刊薬業",
+      "category": "物流",
+      "publishedAt": "2026-12-17T19:30:00.000Z"
+    },
+    {
       "id": "b6b58f36fe9edbd9",
       "title": "ドローン物流の実証実験",
       "description": "東日新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -603,6 +630,15 @@
       "source": "東日新聞",
       "category": "物流",
       "publishedAt": "2026-12-17T15:04:10.000Z"
+    },
+    {
+      "id": "986f0f1867fd4b41",
+      "title": "滋賀・高島で3台絡む事故 4人けが | 関西のニュース | ニュース",
+      "description": "ktv.jpが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wa2FPN3E3dkJCX1F4Zmd2czZicXFmT2NYX2d4WVg0UXprVmY5WXpSWTJwRVF2c2twR0s4b1NUVXMyNERoLTVKWHIxZTB2Rm1aZlJkaQ?oc=5",
+      "source": "ktv.jp",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-17T13:32:10.000Z"
     },
     {
       "id": "f8dc4e9f2bb490a3",
@@ -630,15 +666,6 @@
       "source": "看中国 / VisionTimesJP",
       "category": "道路・交通",
       "publishedAt": "2026-12-17T12:00:42.000Z"
-    },
-    {
-      "id": "9d06f7dae909105d",
-      "title": "【アーカイブ配信開始】「物流DX未来会議2026」― 構想から実装へ 現場は、動くのか ―全30セッション・参加申し込み約2,000名",
-      "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41V0pSWHIxOFNnRkM3VVJpaExBX19vRWVRcTFqWVVrV0NpMnRZUHZYTXZQN19ZMTJCSVMwRG1yNlBUbkNORVh1bHluMFhPS3lVcTcyVA?oc=5",
-      "source": "ニコニコニュース",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-17T12:00:28.000Z"
     },
     {
       "id": "e2846826219a6276",
@@ -693,33 +720,6 @@
       "source": "LOGI-BIZ online",
       "category": "物流",
       "publishedAt": "2026-12-17T09:40:35.000Z"
-    },
-    {
-      "id": "732dd82923752352",
-      "title": "電柱に激しく衝突 泉区の国道で２トントラックが事故 運転していた５０代男性けが〈仙台市〉",
-      "description": "FNNプライムオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZUUdxWTdFanBoUXU0M2poOUFtTVpOZVlQcWRWM1lEZEpXV3JBbXJ6NGNWN1dSSkJKZVJVeDFhZ0NOcXNfTDBKRE9LMTJMZw?oc=5",
-      "source": "FNNプライムオンライン",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-17T09:34:00.000Z"
-    },
-    {
-      "id": "ad89c8535cbccfa2",
-      "title": "ecoプロパティーズ／福岡県小郡市の物流施設で内覧会、1月21・22日開催",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HcjNkVDVHRWhNVHB2X2o2Y09JMlNiTmRNRHNXclptd0ZQRWpOWHo5VmxsNEN0MDJuWG1XalhyZU1jbmFUTHdVMmdBdkhMZzloRFNkQg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-17T09:17:24.000Z"
-    },
-    {
-      "id": "b11e3f7b4c4232b2",
-      "title": "CRE、埼玉・川島町で物流施設開発へ - LOGI-BIZ online",
-      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LNkloVnBETGpPc3ZoMFgzZHlsWVRfaGNKdWp3M1UwZXBKSEhhQnd4eXoySnZ6WnZtMGFqM0lBbUlKLVlMNWtEVWNRNA?oc=5",
-      "source": "LOGI-BIZ online",
-      "category": "物流",
-      "publishedAt": "2026-12-17T08:53:25.000Z"
     }
   ]
 }
