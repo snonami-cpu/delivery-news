@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-21T15:14:05.684Z",
+  "updatedAt": "2026-12-21T22:38:11.416Z",
   "articles": [
+    {
+      "id": "12f829409137380e",
+      "title": "物流施設開発、産業インフラ創造へ新局面",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rOUpRRmVYMFJjelpLdWQyeWVITDM0LUZoTzY2V2JzUFlaQUpabHJ0S2V5Qi1qNmNOTW9xcXBsOHMzbnN6Vi1zcW93?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T22:18:45.000Z"
+    },
+    {
+      "id": "0be8a7f23689c51e",
+      "title": "米アマゾン、30分配送に外部ドローン活用",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kTFJueE5aRWRsb2taZlFJbG96Q3lPZlNaZF9mdy1vMnJEeDhnTGl6Rm1sdWhQMlJsN0ZFTkZvb3VwUHVLOVpUNndR?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T22:18:45.000Z"
+    },
+    {
+      "id": "2351c41e3d8bc70d",
+      "title": "ＦＯＣＵＳ 物流業界で広がる「事業構造改革」の動き",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82WEg5R0FtY1lNQ1VwOVdTSTI4N1dLSFFYdnp2SUJiSllqT2xsQk5jTUZ0bi1oMlpWVFYzYW1HY1NKU1ltRUpwdTcwMmo1UnR1VkUyN1FoRHpBdVJGSFpJ?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:03:08.000Z"
+    },
+    {
+      "id": "08c95c0ffaf13107",
+      "title": "関東運輸局・澤井局長会見 中継輸送の普及に向け周知・啓発に注力",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Mb2paa0FHalpCVmZQbnRjRkVoU1NSeEZmcDVfeHFlZThuaHRkLVNWWGg2bUFIcFh0UzF3R2NaYXY2bmc1dkg4eG5MWnVmWEg3T1NzX01NeE5xT1o5dWVr?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-21T21:02:51.000Z"
+    },
+    {
+      "id": "ebd803b1255823c3",
+      "title": "森永乳業、物流関連事業を手掛ける子会社の森永乳業販売とモリテックを吸収合併へ - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2TUJ3RFZDNFJ2XzZ4U2N0cFJUME9obHc0U3NESzdCeWVERXZHYTFZVWlUSG9CYmZLMUJCblJlSkZQV2s1VTM5V3JWaw?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:21.000Z"
+    },
+    {
+      "id": "78d73190b112cfac",
+      "title": "大和物流、仙台市内に半導体関連業界向け物流拠点を新設 - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ILTRIOVl6RmxUUUVYanFYNHF0OGlZcFRoOWNPVlgzYTVmSFI5M1hMWjdudVRXaTNqbnJ1QnFROHRTTHNTR1B0YzVYSQ?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "id": "821e430f4ff1576a",
+      "title": "国際物流業務にＡＩエージェント機能",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcjF0VW1iUFF0T0hKQVczNm1qWEdyQWFQY2JzbU1CVWxBaDNkZUFON2hJMy1ONkpaTzQwMEEwLUhwZHZ6anA5R2U4X3dYSkZEOTdESXJlSk1zMUFLRFNr?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "id": "a649009699d8c51a",
+      "title": "ジェリービーンズＧ アイスクリーム配送の三紅をグループ化",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsOW8tZEx3N21wTFhucFh4WXROS3N6UUZRZ2tHa0J3UkJiUVJHWEQ5UkNRZThOenBoYlVNQlBhVThDZV9FVFJTSkdyc29Id1pQZS1SZDFROXBPaFA3RnM4?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "id": "7ae1d81e6a3cf0fc",
+      "title": "ＣＲＥ 埼玉・川島に大型物流施設を開発",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SYkwwb2dCbkJrM2k3Qm1LOVpPek5nZkFHdzM5aFhlVWFHNXp3OVRkSkZlQ01vWkVCeklmTWtQb3F2aDFIZ0kwRGtGQmItdkVlYWgySXZtNkNBZjBhSm4w?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "id": "cc286aec39ad4398",
+      "title": "クロス・マーケティングＧ 伊勢原市の貨物自動車運送事業者を子会社化",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVjJvU1NDMGFEUG5PYUdSTnhBM2dJWmdpem5uSDNyTk1LeHQ4ZkoxU1h5QktPZHFUTTFDTmJ5ZTJndWliQUlKYTdRbXl0SjVzS2xvdVJTNjZLNDYtR2Nr?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "id": "68bd5fe308b4daa9",
+      "title": "福山ドリーム運輸 初の外国人材採用、「延長」見据え襟正す",
+      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qMmdtLTlUTFQ3ZDlIUnZ1cm8yRk9ESmdZanFkOHNLdFBFcnVzS01xVWtYWmR4TkFLaDZmMC1nejlwcUdCeXhCRnN3RWxsQQ?oc=5",
+      "source": "物流ウィークリー",
+      "category": "物流",
+      "publishedAt": "2026-12-21T17:36:22.000Z"
+    },
+    {
+      "id": "66a1e390c137dfb9",
+      "title": "ファーマインド、水戸ホーリーホックの アカデミー選手へ年間約6,000本のバナナの目録を贈呈",
+      "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QaE1jaGhsYUdSVEptTFBGemFUSGE5NVlxYU8wMlJGaUgtam95RHBteWItNnpPdjVsRURWajhTR0tpVXpNYnBDc2JBWjJEWE1ZUXkyNg?oc=5",
+      "source": "ニコニコニュース",
+      "category": "冷凍・冷蔵",
+      "publishedAt": "2026-12-21T14:21:24.000Z"
+    },
+    {
+      "id": "f9e2935a64a2d251",
+      "title": "【東北道】郡山市内でトラック衝突事故 3時間半強ぶり通行止め解除（21日20:50現在）",
+      "description": "千葉テレビ放送株式会社が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBydXJLbENZXzdsN0dIeUNRZ2oteVBuSHRraFBzUnJvNHM4eWVGVzVfMDR1cTlsaGpsOWdZdWpWclZCc0R4dnRUUDdac1VQb2NBelBCTTUxSE8xUko5ZzRF?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-21T13:12:36.000Z"
+    },
+    {
+      "id": "f70cfb1a6d2ca8af",
+      "title": "欧州で貨物詐欺増加、運送会社になりすまし",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kOU5mb1J2ZUZaZ2VlUVBIUzBUWkZfOVNkNzhzRGwzNGxidkFMSEVwWndoaHhOX2xIbHdCNkJzUV9tbnV4QVprbWxn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T12:55:38.000Z"
+    },
     {
       "id": "298a2872d1f4d7b4",
       "title": "物流の「離陸期」探る、2月にPIシンポ",
@@ -9,6 +135,24 @@
       "source": "LOGISTICS TODAY",
       "category": "物流",
       "publishedAt": "2026-12-21T12:55:37.000Z"
+    },
+    {
+      "id": "56898ec584ba5b22",
+      "title": "霞ヶ関キャピタル、函館で水産･物流の連携を議論",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6TnBFQy1XWVVRNUNxMnRtXzE3OGN0VDQ4Z015MDRaYmlhOTNsckFRMTNVSVlOdnBXUExUWWhmY0RIMnhVbENQWVhn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T12:55:36.000Z"
+    },
+    {
+      "id": "bbcf123b5169bbd1",
+      "title": "駿和物流、中大規模EC向け発送代行を開始",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xRXB3QTZEOFRPOVdPT1h2OGZYRlBia3VIZmxaYVAwakNnQzNUV1NqUjZ1dHFZWmpoRVp3V0FhY1hHSklaMjRkLW1R?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T12:55:32.000Z"
     },
     {
       "id": "4e4fc78acb7ff8f5",
@@ -29,6 +173,33 @@
       "publishedAt": "2026-12-21T12:55:30.000Z"
     },
     {
+      "id": "f96cb658e62f01fd",
+      "title": "SBS、M＆Aと拠点開発で物流基盤強化の1年",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHY1BTZks1WVhEZnpWXy1nTGdIczNVcHdNSE9SUDVXbnlLSzNpc2pUMWtNN3RkWmVJM2NXeV9Lbk1XY3ZkQ01FUnF3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T12:55:29.000Z"
+    },
+    {
+      "id": "48e703cbcc637db9",
+      "title": "相模原で大型トラック荷台から「煙が出ている」 国道が一時通行止め",
+      "description": "カナロコが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9McWEzVjlTX1JOSjUwNmtDdmJzQ3ZUSU8tSk9TZTF1YllGeHFZOC12VXZjQmZaZlJmTXptWTliMnI2WTJhZl9qR3ZTSnZmRmR4VTd6eGs5ajg4aGpoY2VxWURkOHJSNk5FdU8xSWJR?oc=5",
+      "source": "カナロコ",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-21T12:50:00.000Z"
+    },
+    {
+      "id": "c1002686c292a782",
+      "title": "DHL、アジアの電池工場新設で物流需要開拓",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9udFduRFM5RkNKd05qZEE5THBOVEFONmR0YmtKQlpVQVFOLUJyRXE4eDBhQ2ZTU3NRV2tnZDhncWU0M0hGN0FSejZR?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T12:19:11.000Z"
+    },
+    {
       "id": "21756725d7c706c5",
       "title": "国道でトラックと正面衝突する事故で発覚 酒気帯び運転の疑い 乗用車を運転していた自称・会社員の50歳男を現行犯逮捕《新潟》",
       "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -47,13 +218,13 @@
       "publishedAt": "2026-12-21T11:15:00.000Z"
     },
     {
-      "id": "86314d20a5c9343f",
-      "title": "ファーマインド、水戸ホーリーホックの アカデミー選手へ年間約6,000本のバナナの目録を贈呈",
-      "description": "STRAIGHT PRESSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrNm1od29IZlNMSmQ4dlRMVHQ4VHJrNVZ1OG40X1NNRFR2T1o0czY1VDkzRmRsWlBVdUtDYzF0UlNBcWVVZ2RkRkVhSGpYcnVEZU5wd2xLb1JzRXNueG5NZmpxdXFiTTB4UVh0c0UwQzAzdW1rOGc?oc=5",
-      "source": "STRAIGHT PRESS",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-21T10:19:54.000Z"
+      "id": "dac5eccc9086b2ea",
+      "title": "すり抜けた後にオートバイが転倒、トラックにはねられた男性が死亡（京都新聞）",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wM1drdzZNRVhhN0ZvNUM2RmUxSkdsNmYwV0s2N1c1eTNOU3o5S2dpTW1xRnZKVzVUM0tGR28wMGZJNWhFbXl6a2NSNjE1NHByeGlxVzVwZXZmVk43b3NCdFBJanZyMmVCcEtCc3ZwM1F4MlBETzZLdGhmZU11UWc?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-21T11:00:38.000Z"
     },
     {
       "id": "b598827a43c292f8",
@@ -65,6 +236,15 @@
       "publishedAt": "2026-12-21T10:09:57.000Z"
     },
     {
+      "id": "29987bf6d6aebf79",
+      "title": "大和ハウス、白山市の物流施設を災害時支援拠点に",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xTHBtVXJ2MVlDOEVlNHZsZFRmT2V4N1g5WHQ2dWpxVGxYWW9TbE8zVVpVczgyaF9kSi1JaDByRGN2cE0zZWFfaFd3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-21T09:07:50.000Z"
+    },
+    {
       "id": "f1ff40e3c4e49a5d",
       "title": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口・防府市",
       "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -72,15 +252,6 @@
       "source": "au Webポータル",
       "category": "道路・交通",
       "publishedAt": "2026-12-21T08:35:19.000Z"
-    },
-    {
-      "id": "2351c41e3d8bc70d",
-      "title": "ＦＯＣＵＳ 物流業界で広がる「事業構造改革」の動き",
-      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82WEg5R0FtY1lNQ1VwOVdTSTI4N1dLSFFYdnp2SUJiSllqT2xsQk5jTUZ0bi1oMlpWVFYzYW1HY1NKU1ltRUpwdTcwMmo1UnR1VkUyN1FoRHpBdVJGSFpJ?oc=5",
-      "source": "カーゴニュースオンライン",
-      "category": "物流",
-      "publishedAt": "2026-12-21T08:32:28.000Z"
     },
     {
       "id": "a5560b58f9bda889",
@@ -101,6 +272,15 @@
       "publishedAt": "2026-12-21T08:24:44.000Z"
     },
     {
+      "id": "a20f2d00eebdae97",
+      "title": "フィジカルAIで物流・製造現場の「少量多品種」作業を自動化",
+      "description": "東大IPCが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3VGpXNjB5R05IZko4UG9aSzdWVnZ5ejUzeXpyVUp1c2FsUGI2LVJzMlZNN1FhVGg1dy1Nckp0amhYM0Z6MXhNMEtqV0RsSENXRUxJX0I3Q0F6dw?oc=5",
+      "source": "東大IPC",
+      "category": "物流",
+      "publishedAt": "2026-12-21T08:12:03.000Z"
+    },
+    {
       "id": "13b9c9f258036166",
       "title": "国道2号／トラック火災のため防府市内で通行止め",
       "description": "トラックニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -110,15 +290,6 @@
       "publishedAt": "2026-12-21T08:04:00.000Z"
     },
     {
-      "id": "a20f2d00eebdae97",
-      "title": "フィジカルAIで物流・製造現場の「少量多品種」作業を自動化",
-      "description": "東大IPCが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3VGpXNjB5R05IZko4UG9aSzdWVnZ5ejUzeXpyVUp1c2FsUGI2LVJzMlZNN1FhVGg1dy1Nckp0amhYM0Z6MXhNMEtqV0RsSENXRUxJX0I3Q0F6dw?oc=5",
-      "source": "東大IPC",
-      "category": "物流",
-      "publishedAt": "2026-12-21T08:03:45.000Z"
-    },
-    {
       "id": "ebbc4d75b5c421bb",
       "title": "【続報】物流各社／ANAカーゴのシステム停止、沖縄向けなど一部遅延続く",
       "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -126,15 +297,6 @@
       "source": "物流ニュースのLNEWS",
       "category": "物流",
       "publishedAt": "2026-12-21T07:49:41.000Z"
-    },
-    {
-      "id": "11194b24de66870a",
-      "title": "小売物流市場―2026年～2032年の世界市場予測",
-      "description": "Newscast.jpが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tXzl6U3B3MGFHemRaWV96TVlOUGl1TU95TTBJenhSVEl6TjMwM0pLVlcwVU1NSGR4czc5VjJZdm8wRk5ieThUbEtTZUEwZzA?oc=5",
-      "source": "Newscast.jp",
-      "category": "物流",
-      "publishedAt": "2026-12-21T07:21:00.000Z"
     },
     {
       "id": "ad6f6fbbc9db8400",
@@ -182,6 +344,15 @@
       "publishedAt": "2026-12-21T07:01:00.000Z"
     },
     {
+      "id": "06074b3e63d2b1f9",
+      "title": "経産省 〝荷主起点〟の物流拠点共同化推進",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQnNHWjJxV2VQWERneXZMSThNSXhla05UYTZSY3pTRU5EZVRFOUNiQmYxWGk0Q2ZaTTNEaEowM1NaVENINTJTTXNreWRjRXRmTmMwR19BSEstWGZrWW9R?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-21T07:00:00.000Z"
+    },
+    {
       "id": "1bb6d0a3bc61ed64",
       "title": "ロジスティード 出荷・配送情報の一元管理で特許２件取得",
       "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -227,13 +398,22 @@
       "publishedAt": "2026-12-21T06:36:31.000Z"
     },
     {
-      "id": "68bd5fe308b4daa9",
-      "title": "福山ドリーム運輸 初の外国人材採用、「延長」見据え襟正す",
-      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qMmdtLTlUTFQ3ZDlIUnZ1cm8yRk9ESmdZanFkOHNLdFBFcnVzS01xVWtYWmR4TkFLaDZmMC1nejlwcUdCeXhCRnN3RWxsQQ?oc=5",
-      "source": "物流ウィークリー",
+      "id": "3770a6501ac3306f",
+      "title": "山陽道上りで軽自動車が燃える まもなく鎮火も山陽道上りで一時交通規制 岡山",
+      "description": "ｄメニューニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcHM4QU5jOWdrenRiQ1oxRlhMRlJLMDU1ZnZLdkk1bE5VSFZOTVB3SjNmTnIyTUd5LVV5SFRSSGQwdG0zY0JhbjVuSGFGR1VGYl9UakJGbXRsb3RzbEJkcHVqYVF1NWt5T1NOUnFDZjjSAXZBVV95cUxOZXlkQjl3Zlc0ak9WTDc4bnVfaS1CVmFyWUFzLXJNUkMyV0pKblBjVmotUjRUaDBlUE44THlBbUxzczN2bjhnZFU0UVZjSHRyUVlHT3k3YnZSNHo2TFZONUFoazJTUzliMVZ6RUVIVFhxUkJsOFRR?oc=5",
+      "source": "ｄメニューニュース",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-21T06:27:00.000Z"
+    },
+    {
+      "id": "9e884c45e0119f81",
+      "title": "project44、物流可視化市場の推定シェアで首位",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qR1htUXJ1U3RRSzUydWpkLWpIZ1VqTDl6ZldhSWszbWdfYi15aDFzWjNXT2pBbFg4NkVrN3VtdWtaVGtlQXJNNHh3?oc=5",
+      "source": "LOGISTICS TODAY",
       "category": "物流",
-      "publishedAt": "2026-12-21T06:26:35.000Z"
+      "publishedAt": "2026-12-21T06:17:09.000Z"
     },
     {
       "id": "1c20a4b4d86c4d16",
@@ -263,15 +443,6 @@
       "publishedAt": "2026-12-21T05:53:18.000Z"
     },
     {
-      "id": "f58149404423c454",
-      "title": "低温商品に出版物の配送 台湾セブンの物流システム、完成の域へ （3ページ目）",
-      "description": "日経クロストレンドが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUEhpckoyaWdFTjR2NV94alEtN1hiTTZsR09NNE5fZnRmWk1QMlA2T3pVSDREeXlUYnlIcjdSWGQ5MlpvcjExcU1VekZJa0ZqeUg0Y1FMVUhLVHM5aGhIZnBrdEh1cVZBOElWZHdXNEE5dWtYWkh4ZmlUdlhseXJGbUMtZjJGU1dUWW1PQk5PNjA4ZFJNaWc?oc=5",
-      "source": "日経クロストレンド",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-21T05:51:25.000Z"
-    },
-    {
       "id": "aaba94e86952befe",
       "title": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良、39人搬送",
       "description": "47NEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -290,6 +461,15 @@
       "publishedAt": "2026-12-21T05:37:01.000Z"
     },
     {
+      "id": "5632543517e3a3b0",
+      "title": "【官学連携で社会貢献】金沢工業大学の大型物流ドローン「エアシェルパ」が東京消防庁の共同研究開発事業に採択。山火事の消火活動を空から支援し、消防隊員の負担軽減を目指す | 金沢工業大学",
+      "description": "Digital PR Platformが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83U24za29iSEVXelA1eEM5MkQtZmVqSlhfRGNfN3VYTVFvVEtHWkxlTHNEcXhhV1hRZlNzTFVvRHJLVlU?oc=5",
+      "source": "Digital PR Platform",
+      "category": "物流",
+      "publishedAt": "2026-12-21T05:23:47.000Z"
+    },
+    {
       "id": "cffe3bbc42587caf",
       "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
       "description": "NHKニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -306,15 +486,6 @@
       "source": "物流ニュースのLNEWS",
       "category": "物流",
       "publishedAt": "2026-12-21T04:59:20.000Z"
-    },
-    {
-      "id": "12f829409137380e",
-      "title": "物流施設開発、産業インフラ創造へ新局面",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rOUpRRmVYMFJjelpLdWQyeWVITDM0LUZoTzY2V2JzUFlaQUpabHJ0S2V5Qi1qNmNOTW9xcXBsOHMzbnN6Vi1zcW93?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "物流",
-      "publishedAt": "2026-12-21T04:55:25.000Z"
     },
     {
       "id": "ef5c0eeb20235d72",
@@ -342,6 +513,15 @@
       "source": "Howl.link",
       "category": "道路・交通",
       "publishedAt": "2026-12-21T04:31:25.000Z"
+    },
+    {
+      "id": "3cace44dad912d89",
+      "title": "雪の影響ピーク超え…高速道路で実施されていた予防的通行止めは順次解除",
+      "description": "ABEMAが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMDREbFpjbkFSSWlzWnlZbHB3djhkVWFXN0Y0NXRiOEhHN0Y0eHotU3NFT0xaVnhXWEI0cnVqMWZ4VUVuRG5SaGdmSFR5RjlydjJDWllaQlM2ZHM?oc=5",
+      "source": "ABEMA",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-21T04:29:16.000Z"
     },
     {
       "id": "eb726f945c6c8b59",
@@ -398,15 +578,6 @@
       "publishedAt": "2026-12-21T03:04:00.000Z"
     },
     {
-      "id": "f6912e89231b5adf",
-      "title": "首都高湾岸線で大型トラック炎上 運転手は自力で脱出 一時、通行止めに（2026年12月20日掲載）",
-      "description": "日テレNEWS NNNが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44cC1NRFJodVVjdkZZNmEyQVhZMFJsRnZaN2o0RS00X3JSdlF2a0tQdzhZZ1d2SFlqM2plUXlSUVNVODJQb2NCMUgtMVNKb3BYR21LNGRMMzhiS2htRGxEYm14a3BFTnVxZWJib0JiVUh0T0ppQThjSEhDVEE?oc=5",
-      "source": "日テレNEWS NNN",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-21T03:04:00.000Z"
-    },
-    {
       "id": "3fd366a5c8171c20",
       "title": "首都高湾岸線で大型トラック炎上 運転手は自力で脱出 一時、通行止めに",
       "description": "ライブドアニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -459,6 +630,15 @@
       "source": "ライブドアニュース",
       "category": "法令・行政",
       "publishedAt": "2026-12-21T02:30:00.000Z"
+    },
+    {
+      "id": "8e557a55e6390e72",
+      "title": "置き配盗難は原則補償なし 国交省の新ルールで消費者の負担はどうなる？",
+      "description": "cokiが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82dEpMLUl5TllvdEVsYmdVMDdhVmJpeFVxam5VV2NWQTlpWVBMdFhiN1ZUbHZsVk1KOTRsS013Y09ZcmxUQWEtOG0yd2F0YzQ?oc=5",
+      "source": "coki",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-21T02:16:39.000Z"
     },
     {
       "id": "90096bcaa2945c64",
@@ -540,186 +720,6 @@
       "source": "日本M&Aセンター",
       "category": "物流",
       "publishedAt": "2026-12-21T00:24:20.000Z"
-    },
-    {
-      "id": "86bb0fad771b7954",
-      "title": "【現場の状況】交通情報 首都高湾岸線 大黒JCT～東扇島付近 トラック燃える車両火災事故で通行止め渋滞12月21日 #首都高 #湾岸線 #火災",
-      "description": "Howl.linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JdUhnakp5ei13MXF0N2t3SEFMcVZFdFNhRkNQU3hzQTN5dVJqV3ZHTjhvNnpVcHM0Und3?oc=5",
-      "source": "Howl.link",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-21T00:19:11.000Z"
-    },
-    {
-      "id": "9676ef932b64e033",
-      "title": "関東で雪 鉄道・高速道路・空の便・物流などへの影響 昼頃にかけて再び雪やみぞれの可能性",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YOW9Qbm1pRm0tUUtFQWRxYVQtemstZEYtVDRBU3J1ZTIxWGZVSlVUT3JreEk4eUpwWVhvQzhmZHhPbXlKODU5QlZnTFZJajB2?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "物流",
-      "publishedAt": "2026-12-20T22:37:39.000Z"
-    },
-    {
-      "id": "8671beca48316148",
-      "title": "TDGグループCEO 加藤 光一が「物流DX未来会議2026」に登壇｜「外国人ドライバー現場定着の秘訣」を講演 - www.tv-tokyo.co.jp",
-      "description": "www.tv-tokyo.co.jpが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DMlRiRWRNVlVTc2FFaEdrYWx4VllLQ0ZRLXBvQ1A5NVFnREJHTXhLeHBpMUNpUUxpUEdqSHkydThxQzR5c1pfN0V5RFdBQW1CN1BjTGpGZjJ3STJNNkJPbmhIQm1QdzF2XzkzQzVB?oc=5",
-      "source": "www.tv-tokyo.co.jp",
-      "category": "物流",
-      "publishedAt": "2026-12-20T22:29:01.000Z"
-    },
-    {
-      "id": "ae3f87763a631274",
-      "title": "【大雪】中央道や圏央道の予防的通行止め、きょう21日昼前までに解除見通し 東京などの区間",
-      "description": "京都新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mVTJXUnZjRmdCeTdiNDBXSk5sM2t3R05YUWZ1QXNNMWZRbGJMWjVoNEpEN29ya0FQZk0tcDlqU0N1UW9PQmluZzFwRHFTN0ZoZGpUSEQzckE?oc=5",
-      "source": "京都新聞デジタル",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-20T22:20:00.000Z"
-    },
-    {
-      "id": "abc3a8b8a4b77a82",
-      "title": "自動物流道路、謎の「第三のレーン」の正体とは？",
-      "description": "自動運転ラボが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kcW5WcWZCVlF3VnQyU091NF9YU3NzSXJsSzQwUU5XbUI4VVBWSnczQ1FzQlFXeFBGczl0N3hZb1JqUF9aVW1VaQ?oc=5",
-      "source": "自動運転ラボ",
-      "category": "物流",
-      "publishedAt": "2026-12-20T22:19:28.000Z"
-    },
-    {
-      "id": "64fdfabc7e0ec425",
-      "title": "東大阪市の物流会社が“100種類のシステム”を内製!? 「自社エンジニアの採用」にこだわるワケ（1/4 ページ）",
-      "description": "ITmediaが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92MU9zdXJjbnpsa3VsSVFvX0JqME5hYVdDVkpKSFl2LVprX3V5NklIcFFrcTlBaU9lY1paWmlLdXFRRDhrTXBiVlNGbW9aLTZBNXUtblVNMDdOc2ItMmY3OHJJSlJRX2MtSEhQaWh0ck1YZw?oc=5",
-      "source": "ITmedia",
-      "category": "物流",
-      "publishedAt": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "id": "b0b99dca7e8cc7e1",
-      "title": "タビオ EC強化さらに BtoB拡大、 物流も整備",
-      "description": "繊研新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMFlybXZlcTFKNnBRTnhmRlNZOEZ4THRnRndnbmtNbTdpUU9WeFB6V1c3ZGNWYmxELTRUc3NCMUJrTW0yNzd1cU1lcjRKOVho?oc=5",
-      "source": "繊研新聞",
-      "category": "物流",
-      "publishedAt": "2026-12-20T21:28:00.000Z"
-    },
-    {
-      "id": "ac6043b56d76bda3",
-      "title": "ユーザー会で物流最適化ソフトの開発中の新機能紹介／GROUND",
-      "description": "robot digestが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zclJMREZVY3N1MEl3RDdUbVZ5ODNDTVpUTHhDaGVRNzNaTjdwR2pCLV9qenJVNlY3UGJoSkZfUjJxMWFNMVZ6anIyWlktWlk3cG03Q3pKUVkwOEdLdGlDSERrTTJxb1lScWpF?oc=5",
-      "source": "robot digest",
-      "category": "物流",
-      "publishedAt": "2026-12-20T21:01:06.000Z"
-    },
-    {
-      "id": "86ea694b45b69c04",
-      "title": "鈴与、現地物流に34％出資—物流一貫体制を構築",
-      "description": "Jakarta Nippoが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxQWRXeTZTUWxHb0ZxUGh2dU5pX04weWJQcDMyTFhVSER3ZnpTZWlUbUp2clhQeTlyVnMwa1oxZDJnTmdmVnVJM1Y4a2Q?oc=5",
-      "source": "Jakarta Nippo",
-      "category": "物流",
-      "publishedAt": "2026-12-20T20:39:53.000Z"
-    },
-    {
-      "id": "5acf48a0caf2e657",
-      "title": "イビデン、岐阜県内に物流センター新設",
-      "description": "化学工業日報 電子版が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sVl8yY21SWTFFR0ZjN2Rnd05TTnh4ZXdzSWlOVXpfRXhVOTJ5d0xBQ2w4cDZLYjBKOGV5TkFyV0ZQV1dGNTRiOUZrdGd1NHhVUU1Z?oc=5",
-      "source": "化学工業日報 電子版",
-      "category": "物流",
-      "publishedAt": "2026-12-20T20:04:31.000Z"
-    },
-    {
-      "id": "b8d056e61a35c39c",
-      "title": "物流ＩＴ新興のロジ 荷待ち・荷役時間の短縮へ いすゞ、東芝などと実証開始",
-      "description": "中部経済新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtNUhZNC1yUVpwdXJlSGdsZ3pkeFF4dVJKVExJcTF1NXRNY2pKenRXWThOUFdaajJKUmFsajlsU2xEd09ab1RqUXYzdF9zNktyLTMwdy1STFQ3NTZOQUZhY09qVHoxQjFTLVZtcXNoTjhXMm8?oc=5",
-      "source": "中部経済新聞",
-      "category": "物流",
-      "publishedAt": "2026-12-20T20:00:00.000Z"
-    },
-    {
-      "id": "779173f83e0f479c",
-      "title": "【全国初】ドローン物流実用化へ 豊川市の人口集中地区で県道またぎ荷物輸送",
-      "description": "東愛知新聞社が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OS0o1NUtYMFU1QkdXVDE4OGZJRUs4Z0xxU29lQVVYa3R1U2FxcThSRDJlN1hPYmVOV0d4VnhKQnB6ZWVYZ2F3cVBmWElQRHhvZUdkTWN5SmZ4S3Nq?oc=5",
-      "source": "東愛知新聞社",
-      "category": "物流",
-      "publishedAt": "2026-12-20T16:01:10.000Z"
-    },
-    {
-      "id": "cfcbcb42386fcb3c",
-      "title": "雪の影響 高速道路で予防的通行止め 鉄道・空の便にも可能性",
-      "description": "ｄメニューニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaW5SU3hsZkVNcXpMdVpfOXhuX19UdThVWTJHWlY2c2N2S29XUldQcTA5ZnAwSXpjSXppTU0xcFUxaXlZUHNwdHJlbktHVlVUbHNlblJhSU41STA3dV9pMnlqbnh4MXc1WjV4cWlZbm4xazB0X3JjTmszNE5FYXo1dm5UR0owaknSAYwBQVVfeXFMTWp0anlxTEZVSXY0bzRDNlpyZ2ZMeDBTUjNXekJnVjJOcGZMMWVSdmRseW5wM3ltR0I0eTNKRGNZZ1FBa1c4Q25VTm9sLXpXTHRaTFFVbklOcFRSbFktZzhQMkdsVUc1ZDBkcFR3T0hUd29QZHRVcENKM19LSUhZVjRWZkNMT21Xd3VlRng?oc=5",
-      "source": "ｄメニューニュース",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-20T14:59:00.000Z"
-    },
-    {
-      "id": "40ed48402fed41eb",
-      "title": "中国国家鉄道 11月の1日平均貨車積載数が20万両を突破 過去最高を記録",
-      "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zaWVlQ193d0REWi10MEtudkVfUGtheWtmYmZGYXlBdkYtSHo3S1VGc1BmbmlwYndRcXcyWlMzSHV1azZFVERRb0VwN1haTjcyYloxTA?oc=5",
-      "source": "ニコニコニュース",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-20T13:03:10.000Z"
-    },
-    {
-      "id": "d66b7f607df9f1c1",
-      "title": "【事故】国道19号・塩尻市広丘野村の九里巾交差点付近で大型トラックがスタック 広範囲で渋滞・立ち往生が発生「絶望的光景、メチャクチャなことなってる」",
-      "description": "Howl.linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Jd1d5eGgwYVFPdS1maWdXaVBSc25lYzBwcXJ5NTJYRks5RTdKTEtPNnBOT3hnRS1NeU9z?oc=5",
-      "source": "Howl.link",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-20T12:51:43.000Z"
-    },
-    {
-      "id": "269e8f55afb50668",
-      "title": "国道14号線でのトラックとバイクの事故で男性が死亡",
-      "description": "Laodong.vnが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWURvdWM4UTNqZjJud19qVk1hNjFDcVloSUFlNGkwVzFLdHFCbUlyekNMNnRDc0lrbGJyTExSTHFvYUFhMTk1UkhvbWxaNWhscVdwb01DZDJBbEJmaW80V0FOdEtXNm1YTUdBb3UybEFwS2psdUZzcWprSnFrSGx1bEF1ZF9YZGxHd2VwY2FFVUt1REVZN3NCZXZLcUNrSkF3aVEteTllMGVLTVFwWVE?oc=5",
-      "source": "Laodong.vn",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-20T10:29:18.000Z"
-    },
-    {
-      "id": "51282e18a7d40928",
-      "title": "大王運輸 野菜の試験栽培を開始、地域産業の可能性探る",
-      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vUzAwd3FGYUhnZDA5cG1hY3VZZUFCUVo2cmIwQjJXV2VucF9fMUxXdzVlRGtqTTdQeGp3VnhwMF9WMl9lSkFHem1VRHBXZw?oc=5",
-      "source": "物流ウィークリー",
-      "category": "物流",
-      "publishedAt": "2026-12-20T10:08:43.000Z"
-    },
-    {
-      "id": "4a3e475447ee3b1f",
-      "title": "関東平地でも大雪のおそれ 鉄道・高速道路・空の便への影響は（午後6:30）",
-      "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ZFdUNUZNVTFUQ0JpelRXLVdTX3BEWW1qN1JkNVRCY0Q0LURETkRPRDZ3MjFNVTFYUWdGazJfUHM0R0FKd3BfSDZVM1JmMkFpV2hhdWRhM3hFM1N4Q1FxcUdqSUN6ZGVqcndEQ2xB?oc=5",
-      "source": "au Webポータル",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-20T09:42:24.000Z"
-    },
-    {
-      "id": "176f4c2109f50122",
-      "title": "低気圧影響、関東で降雪 高速道路は予防的通行止め",
-      "description": "山陽新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yQ2JjUU1lSDFZZktCS0VxcmdvMlg5ZlZvMGNabWJlZDliOXNPTFZ6Mll3d2w3aERZV3ZuWk9oR3VtdzZ5WWNvbGlteV96SG1LSlE?oc=5",
-      "source": "山陽新聞",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-20T09:18:00.000Z"
-    },
-    {
-      "id": "d4ac8eb5199c3a58",
-      "title": "スキー場に通じる道で通行止め 約４キロの間にスリップ事故が１０件以上 けが人はなし 除雪作業進める",
-      "description": "Howl.linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mZnFMT2REQzZMV29Jd1pvMXhhRlViSFZ3RTB0bFJiM2QzR0tZY2dwOHlkU0ZuSFVYS3hR?oc=5",
-      "source": "Howl.link",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-20T08:05:00.000Z"
     }
   ]
 }
