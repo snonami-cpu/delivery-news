@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-23T14:53:20.093Z",
+  "updatedAt": "2026-12-23T20:40:08.958Z",
   "articles": [
+    {
+      "id": "a10867fdc0a61044",
+      "title": "【通行止め解除】東北道「白石IC～仙台南IC（下り）」 山形道「宮城川崎IC～村田JCT（上り）」",
+      "description": "日テレNEWS NNNが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRDhvWUpkVl9Qa2hUNFlENjlrWmxUTHdZQzNMaFRzaGI0anF5TXdPQUhJVkd5U014QUZ3aFoxdlU2b2FxTTR2X0JqRENfSFVmR2VmREJucUpXSkxnOE1xNWFpV21QRnp4a2VlcEpIUTVKeXozT0pzMy1wakRaWkE?oc=5",
+      "source": "日テレNEWS NNN",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-23T20:05:00.000Z"
+    },
+    {
+      "id": "be3e59ebb278f4c3",
+      "title": "2026年の年間ニュース記事アクセスランキング発表",
+      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaGI1cE5EQlNuT05kSDRqYklPaGVTUXZzMWNKR0tzNGZwUVdZQ0lSdk90V2dwOVJqSkNxVW9yaTM2WHRMQ3pZUGtWTVoxOTIzOWVvMw?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "category": "物流",
+      "publishedAt": "2026-12-23T15:41:41.000Z"
+    },
+    {
+      "id": "0a8918889c910733",
+      "title": "【速報】車両火災で東北道、山形道が通行止め 宮城・村田",
+      "description": "河北新報オンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DdTlmZXlmRjR0ZnJQQUNFcGVocGFFS0NBVGhndlkxaFhZUHg5dFhyVUVDUEx5WDBBMUtPNzN3Q3lRcnZTOXp5MTRsbHI4d1NNcTU4cHVQVWNnN3c?oc=5",
+      "source": "河北新報オンライン",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-23T14:56:04.000Z"
+    },
     {
       "id": "d72da4d42be5e8c4",
       "title": "「コナミスタイル」で顧客の登録情報2557件、配送情報延べ9784件が流出",
@@ -27,6 +54,15 @@
       "source": "PR TIMES",
       "category": "物流",
       "publishedAt": "2026-12-23T12:23:09.000Z"
+    },
+    {
+      "id": "fac07ccd9a3155fe",
+      "title": "ネクストビジョン 「ＵＬＴＲＡ」提供開始、 運送業務を一元管理",
+      "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82Zm9VQ2w0M1NEWVNaRkswY3ZJYkFpYktHVWtqVUZhRzBRdWNyLVhfalRCMWgzRlJvaTk1VGlzcl91Ym5OUE1YWmdsUmV2UQ?oc=5",
+      "source": "物流ウィークリー",
+      "category": "物流",
+      "publishedAt": "2026-12-23T12:15:25.000Z"
     },
     {
       "id": "f5569cb3081dd4f6",
@@ -66,11 +102,11 @@
     },
     {
       "id": "1bc5f88f75a9a4d0",
-      "title": "公正取引委員会／無償で「自動車の運送」など自動車ディーラー5社に勧告、商慣習に警笛",
+      "title": "公正取引委員会／無償で整備事業者に「自動車の運送」など行わせた自動車ディーラー5社に勧告、商慣習に警笛",
       "description": "トラックニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdWdveHlrQlZ6WktJN0NxUEF3WHRONmQ3Vzh4d2FsU3ZNYXNfX3cyTXAtSlFmN0JYNmxZWS12TGxKZ3dsa21EaTFXWTJmVE1WMWNPYw?oc=5",
       "source": "トラックニュース",
-      "category": "物流",
+      "category": "法令・行政",
       "publishedAt": "2026-12-23T10:27:00.000Z"
     },
     {
@@ -80,7 +116,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuUnlVaDQ4NGNRUG82eDBjbUhWQTNhSHpTOGl4SFVOTHhkOGhEQldPY21VNFRpMVI1cjJtRlU0UDRaeUoxZGo3YWVadzJtUQ?oc=5",
       "source": "物流ウィークリー",
       "category": "物流",
-      "publishedAt": "2026-12-23T10:02:46.000Z"
+      "publishedAt": "2026-12-23T10:02:25.000Z"
     },
     {
       "id": "d9cf035fdb57ed44",
@@ -117,15 +153,6 @@
       "source": "LOGISTICS TODAY",
       "category": "物流",
       "publishedAt": "2026-12-23T09:05:06.000Z"
-    },
-    {
-      "id": "fdaee755057857c2",
-      "title": "【速報】東名高速や名神高速など12高速道路、週末から「雪」予想 ネクスコ中日本、冬タイヤ装着呼び掛け",
-      "description": "ｄメニューニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXRFNWM2SHU5MzVaYktyUnZZMTVxSVJSelc5Vkh6WGV3Wk1sb3FHMnJjUktxN0MxZnFpR3BVOFZaalgwdE5XcHVoUHVVWGxyRXZhcFNkN1pCM2YySHNsblVsWWo1bEZNWXN0ZDVtamFPTFluX1F4T1Q5bk52cFNiT2dlaWs0QdIBiwFBVV95cUxQeFY1VWRKaFBOTWhOa1NWZnhFTS1EN1FPSXZDZDQ5Z1dlNG13WmZJbFE0Z2FrUzJTcXRiWWVzeUhGU2ZDZlB1ZG5wZVdTMDJrSTNxZzhZeTFUNDNvRHN1emlkbFVFdGkwdmZVTWpuS0NoQVVIOFJFbjQ3cmFiQnY1RHFNcnAwZWtmVFVZ?oc=5",
-      "source": "ｄメニューニュース",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-23T08:25:00.000Z"
     },
     {
       "id": "a17768d36cb85221",
@@ -191,6 +218,24 @@
       "publishedAt": "2026-12-23T07:00:00.000Z"
     },
     {
+      "id": "42e6321f2a97efdd",
+      "title": "年末特集 ２０２６年の「物流10大ニュース」",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iamV0aUdHZVd0OThNdlJIMW8xWlAxTlI3TUVySWpXOGRkTDBVSXR4d1dXVERLME83YkNuRWFscjZKQnR0V1VUV1RqbzcyVXItU0paZy1WVUNUWlRnS2pJ?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-23T07:00:00.000Z"
+    },
+    {
+      "id": "83eb63e9bfd27fab",
+      "title": "国交省 自動物流道路実証実験を公開",
+      "description": "カーゴニュースオンラインが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zbko3QUFJVHY5RFdVQXZ4Y1M5eXdfVUFXM2lhWjZ6S3dzYXoxNVJvU3VZUks2b0RYQ2gxVWt3YWU3NGNEcnlfaS1MRlBUNTZvazJPeWY5Vms4Si1GbENz?oc=5",
+      "source": "カーゴニュースオンライン",
+      "category": "物流",
+      "publishedAt": "2026-12-23T07:00:00.000Z"
+    },
+    {
       "id": "4586df471eb8131a",
       "title": "2026三方向フォークリフト市場規模マップ：シェア・動向・フレームワーク--年平均成長率（CAGR）5.19",
       "description": "ZDNET Japanが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -225,6 +270,15 @@
       "source": "激流オンライン",
       "category": "物流",
       "publishedAt": "2026-12-23T06:35:03.000Z"
+    },
+    {
+      "id": "412654ea3a3c543d",
+      "title": "日本郵便、年末年始の郵便物・ゆうパックなど配送遅延の可能性 【2026年→2027年】",
+      "description": "ECのミカタが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RM3F6cVlyNGNrbnpuWDFLS0FoM1kyMU85eFhVWjltUkdvejdNNm9EdXlfaFltYzRmTlN3clU2OVJUMTNJenpNTzZnT0l1dlZIOE9INEFTQmxlTWdN?oc=5",
+      "source": "ECのミカタ",
+      "category": "物流",
+      "publishedAt": "2026-12-23T06:30:00.000Z"
     },
     {
       "id": "99251b64abc2a765",
@@ -288,15 +342,6 @@
       "source": "Howl.link",
       "category": "道路・交通",
       "publishedAt": "2026-12-23T05:33:49.000Z"
-    },
-    {
-      "id": "be3e59ebb278f4c3",
-      "title": "2026年の年間ニュース記事アクセスランキング発表",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaGI1cE5EQlNuT05kSDRqYklPaGVTUXZzMWNKR0tzNGZwUVdZQ0lSdk90V2dwOVJqSkNxVW9yaTM2WHRMQ3pZUGtWTVoxOTIzOWVvMw?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-23T04:55:58.000Z"
     },
     {
       "id": "c5b6d0081ac9f6b0",
@@ -380,6 +425,15 @@
       "publishedAt": "2026-12-23T03:29:00.000Z"
     },
     {
+      "id": "c672aa42e2c4822e",
+      "title": "米連邦地裁、ＮＹ市の配送保護条例の施行差し止め（ロイター）",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UcVBsajdXX1BUenJUejNxZk5BMmtoMUtNTHhHVjJ1enY1RzJnZVJwcFg3YWx0Ym9HRENERFVtaTRXZVJ4OTBlakYyREpodVlBUTI2MGNDbXJOckdYakd3QkZzWVRjUVJ6Qk1Pc1V5RXlSYV9zbnBSczQtZWowVjg?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "物流",
+      "publishedAt": "2026-12-23T03:16:39.000Z"
+    },
+    {
       "id": "7102eaaeab3a3260",
       "title": "生鮮品輸送／中継輸送活用「複数の運送会社がリレーする生鮮品の定期便」新会社WEAV設立",
       "description": "トラックニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -387,6 +441,15 @@
       "source": "トラックニュース",
       "category": "物流",
       "publishedAt": "2026-12-23T03:16:00.000Z"
+    },
+    {
+      "id": "a6ff22d95b0af1b1",
+      "title": "《重大ニュース2026》（7）群馬・上武道路3人死亡事故 元トラック運転手に懲役20年、飲酒運転の根絶を",
+      "description": "上毛新聞電子版が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZ1E3NnhBN2FpNHItNEplQnNUOXk2MFZGTi1LakozY2JzUXdhTkZNMGFhcGsxNGFUN29yNW11cjBsRE1pZExoVkdTQkV3WWhpci1GczVJYWkzZw?oc=5",
+      "source": "上毛新聞電子版",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-23T03:00:00.000Z"
     },
     {
       "id": "5fc3c9fc54d753f1",
@@ -497,6 +560,24 @@
       "publishedAt": "2026-12-23T00:00:02.000Z"
     },
     {
+      "id": "4179e86020ce72a4",
+      "title": "ニチレイ、低温物流完全復旧 全拠点で通常稼働再開",
+      "description": "山陽新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzM1ZTY0hMeEEyOXVJZDdzSFJZSUs0dE5hcmNXTkFOa19RYlBtbndnUENqbVR6c0xTS0ZrS0JhQnU2eWp0Ry1KcWxidlotVGZFSkFfZ2JyWlZkanVpZklDWU9zSElOX29SUm5mVDFKRnA0SUM1QUtCTDc4dFc?oc=5",
+      "source": "山陽新聞",
+      "category": "冷凍・冷蔵",
+      "publishedAt": "2026-12-22T23:59:45.000Z"
+    },
+    {
+      "id": "3ca751fd0fb6782d",
+      "title": "日硝ハイウエー、アスリート採用へ物流現場公開",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5uRTRaaHdONTgxRDNqWUhodjc4SzlPZDBvYWNtaXFxU3Q1OHltQjNVSzJwNTRycXhsZlJYckMzdXVvZ1Mybi12LW1n?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-22T22:23:50.000Z"
+    },
+    {
       "id": "d4b2888eeca87fb7",
       "title": "ヤマト運輸の2026～2027年の年末年始、荷物の配送に遅れが生じる可能性。宅急便当日配送サービスで荷受け一時停止・締切時間変更の営業所あり（ネットショップ担当者フォーラム）",
       "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -542,6 +623,15 @@
       "publishedAt": "2026-12-22T20:47:00.000Z"
     },
     {
+      "id": "2ee1e0626c5d1fa5",
+      "title": "雪予報による高速道路の予防的通行止め、驚いたことに文句出ない。「働かないことが是」になった？",
+      "description": "自動車評論家 国沢光宏が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNV1R0S0d6ZS1MMHM0U3d2VzJ5NGxsY2hmaEdzR2Z2ZndqUEFjZlUtd2NXZE5ORVduVF9DZ081RDkyVk83RS1DMXNTUlJnYUJaTnFZRTdVX0VVZ0E3VlpFeGcyZ1lqZlY2Qjh3ZHYzZndGRlFhaTBxQkJGZTViX25yRWxySzJkN1F1U0lmQVpyRl9aZy1qVHRkWDhiXzRMMGlSUDJ2dWhaczV1THVrV1pzd0hOVkxoNDF6UF9xVnM3VXRndkZnenExbXpRZkt5ZVdDNk54RkhnSzRZVGZXT041eFJSQ0tVS29iY0JoZlhFNnpzRzBRdE10a1BiQWw1aHR5bjFsTjJEZ2ZrVXFjbnZVWENyQVZJbGI0RUVCU2VuZTJDd0VqbmFDYWVvMXpjX0hkTnlQb0FiS2drVkt6TnNURXFHT1UzVTFmNDBaUjU1bDI5NjRsb3VzZkhYWHBtLUwzaEdCN3Fn?oc=5",
+      "source": "自動車評論家 国沢光宏",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-22T18:00:47.000Z"
+    },
+    {
       "id": "332df196842dfe64",
       "title": "タンクローリーで高齢女性をひき逃げし、死亡させた疑い トラック運転手を逮捕 容疑を否認",
       "description": "朝日放送テレビが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -549,15 +639,6 @@
       "source": "朝日放送テレビ",
       "category": "安全・事故",
       "publishedAt": "2026-12-22T17:33:09.000Z"
-    },
-    {
-      "id": "2ee1e0626c5d1fa5",
-      "title": "雪予報による高速道路の予防的通行止め、驚いたことに文句出ない。「働かないことが是」になった？",
-      "description": "自動車評論家 国沢光宏が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNV1R0S0d6ZS1MMHM0U3d2VzJ5NGxsY2hmaEdzR2Z2ZndqUEFjZlUtd2NXZE5ORVduVF9DZ081RDkyVk83RS1DMXNTUlJnYUJaTnFZRTdVX0VVZ0E3VlpFeGcyZ1lqZlY2Qjh3ZHYzZndGRlFhaTBxQkJGZTViX25yRWxySzJkN1F1U0lmQVpyRl9aZy1qVHRkWDhiXzRMMGlSUDJ2dWhaczV1THVrV1pzd0hOVkxoNDF6UF9xVnM3VXRndkZnenExbXpRZkt5ZVdDNk54RkhnSzRZVGZXT041eFJSQ0tVS29iY0JoZlhFNnpzRzBRdE10a1BiQWw1aHR5bjFsTjJEZ2ZrVXFjbnZVWENyQVZJbGI0RUVCU2VuZTJDd0VqbmFDYWVvMXpjX0hkTnlQb0FiS2drVkt6TnNURXFHT1UzVTFmNDBaUjU1bDI5NjRsb3VzZkhYWHBtLUwzaEdCN3Fn?oc=5",
-      "source": "自動車評論家 国沢光宏",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-22T14:09:01.000Z"
     },
     {
       "id": "bb90931657f6f6d1",
@@ -578,15 +659,6 @@
       "publishedAt": "2026-12-22T13:00:00.000Z"
     },
     {
-      "id": "0ecec9c750ce4879",
-      "title": "パートナーズ、物流や需要予測の業務別システム提供",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43NDFtWlhuVGdLTjM4MVRhOUVfWUJ1U3c2bVhaMm9fMGRYMWo3MXJ4RW0tNGc2Rm9odU84Wkl5T0xCeTNad29sSVRB?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "物流",
-      "publishedAt": "2026-12-22T12:53:30.000Z"
-    },
-    {
       "id": "f02db92b8fb0f0c8",
       "title": "栃木県内でスリップ事故相次ぐ 那須塩原市では多重事故で６２歳男性死亡（とちぎテレビ）",
       "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -596,6 +668,15 @@
       "publishedAt": "2026-12-22T12:23:01.000Z"
     },
     {
+      "id": "c60b8eb5856ab40b",
+      "title": "三井不、台湾で初の物流施設開発PJに参画",
+      "description": "最新不動産ニュースサイト「R.E.port」が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUmNEczlkZjlWSHRxckw5b2RFYlVVVzBZSHUwSGVpX1hTUjR1d3d1UlhiRnZETmdDSWtKcVNBNUJLSi0zQmJxM2xQd1BfN1VhTEMwWHhOVlMtUGJM?oc=5",
+      "source": "最新不動産ニュースサイト「R.E.port」",
+      "category": "物流",
+      "publishedAt": "2026-12-22T10:33:07.000Z"
+    },
+    {
       "id": "395dbacb59f12427",
       "title": "運送社長「要は人」 Ｍ＆Ａで相手企業に求める姿とは",
       "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -603,6 +684,15 @@
       "source": "物流ウィークリー",
       "category": "物流",
       "publishedAt": "2026-12-22T10:31:55.000Z"
+    },
+    {
+      "id": "678bbf1cc6571222",
+      "title": "旧規格ETC車載器、利用不可に 31年度末から順次",
+      "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TazBiZFZmUmxNdXlacFI5QWlJbnBqbnotNWF0aTREc3ptTGpKRGVTZGJKLThnaWI5M2tnMmVreHNZWVU2Ujk1QTNySUg3UHpJT2tZTEdQdmdvdUJXT2NBaTFzSTJBUUpxR2prR2Nn?oc=5",
+      "source": "au Webポータル",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-22T10:30:14.000Z"
     },
     {
       "id": "835f5c6863522609",
@@ -630,96 +720,6 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-22T10:05:25.000Z"
-    },
-    {
-      "id": "d00676668b5b3ee1",
-      "title": "運転席に電柱がめり込み大破…大型トラックの単独事故か 50代くらいの男性運転手が意識不明の状態で病院に搬送される 名古屋･天白区 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)",
-      "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MZlRkSDE0U0V6UUZYeW9WSHVWT2xKQXFKM0VMdEFPUk5zWEJ0UVNJWFFFdnF2eThmSF9NWnBWcVFKZ25FNUVNZ0duemkxZTBIQl82YnhVTWtkdW9KLVF3d3hpU3phRjQ?oc=5",
-      "source": "TBS NEWS DIG",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-22T10:04:00.000Z"
-    },
-    {
-      "id": "4d6b567cc17f7493",
-      "title": "運転席に電柱がめり込み大破…大型トラックの単独事故か 50代くらいの男性運転手が意識不明の状態で病院に搬送される 名古屋･天白区 (2026年12月22日掲載)",
-      "description": "ライブドアニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xT2o4MDZDT1VHNWRDbGc3S0N4aHdXYWpxdllJN2NlekQ1bVJ5cGpjTVk2OVJQSDdEWlViSlQxaDhwby1CZ3BUYUp2NTI2SzZhTld0RFYtWmNUWVFxMHc?oc=5",
-      "source": "ライブドアニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-22T10:04:00.000Z"
-    },
-    {
-      "id": "381d491f0cdb3200",
-      "title": "横須賀の県道 停車中のトラックに衝突、ミニバイクの女性死亡",
-      "description": "カナロコが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYWpLcHlyYnF3UEdKREdDcF9mLXFrYzl0OEdzdk40RGJ4b05aX3pkakdldndBZXZKWFVnVmlhX2pNNVZGRV83XzFPaGc5VE9JM0VtX2Vjc2NLX1M2RTZrM3k1WjFLMTM5UU5ONlRn?oc=5",
-      "source": "カナロコ",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-22T09:50:00.000Z"
-    },
-    {
-      "id": "3b425a022581323b",
-      "title": "冬用タイヤ装着率、ワースト2位は東名高速道・足柄SA(小山町) 中日本高速道路の管内調査",
-      "description": "静岡新聞DIGITALが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wMFBVdGIzQ3pEUkUxQTNaa2I5NTJFNGhNUGVhazF4TTVEa2ZWazVDMVUxeWY2YURIQXdYR2l3cU5YdkZXbC1VeEFFcmladw?oc=5",
-      "source": "静岡新聞DIGITAL",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-22T09:37:00.000Z"
-    },
-    {
-      "id": "2325b584d9fdd253",
-      "title": "スリップ事故相次ぐ…死亡事故も 栃木・那須塩原市で軽トラックが衝突し62歳男性死亡 神奈川県内では少なくとも40件、茨城では57件確認（TBS NEWS DIG Powered by JNN）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kQ3dZeVZyRGxwUkJMbDlycGJxeTFieFhFQUZWRzl5d1BlVi14REVGdmlIOUV5aHJjQ01BUkFFdjVoa1hQQ0xkQXVVOWxVOXVhTVgtRmJVcWxHSmU4aEJ0NC1tbWx6ejRpX1djOGJFaVhPRktuZndSUFVJc0wxUVk?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-22T09:14:34.000Z"
-    },
-    {
-      "id": "690c02fafd7103d7",
-      "title": "路面凍結でスリップか 軽トラックがガードレールなどにぶつかり1回転 運転手の男性が死亡 神奈川・茅ヶ崎市",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PNUVDRWpHUlBKNzQxQ3dDSXplMk9sZlpMNEhBY1hzdzVZUUc0aGRpWkZMMU9vTU9CWE5tc3dBT3FXa3AyWlZRM21ydzlRT3JCUHJSZTBxV1VnR0R2TjNfbi1GZjlYZ2tGaklrY1pTeGluV0hHaWNmRDZfUVFIU0E?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-22T08:31:46.000Z"
-    },
-    {
-      "id": "753c729fb25f5a23",
-      "title": "三井不動産／台湾で初、ALPと共同で桃園市に次世代物流施設「OMEGA」開発へ",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40VVRvQTVCTHBoNVZkemhRdFhIb01nR1Naek1KTklNX2c2ZzZGR3hVVlB2bFNXbHlJNVFqMXIzWkNod3hSOEdpV1V6elEzd05GWE9JRg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-22T08:03:58.000Z"
-    },
-    {
-      "id": "5def1bcf2ec9e756",
-      "title": "ユーコープ、平塚移転で青果の低温物流強化",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95NURVcC1vTGFlX1gwVVZHc1JKcG1jdlN3ckNabnFFb1p3VUxjYnQxbzBUZGZpQ3ZIX3RMNlJ2NmJra2hNYnVHMjRn?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-22T07:57:43.000Z"
-    },
-    {
-      "id": "e4196010b7dde73c",
-      "title": "東急不動産 物流施設開発戦略2026｜冷凍冷蔵対応の物流施設6件2027～2028年に竣工へ",
-      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CRDRKNFpTWExFdmgtbXQ2V3UzR3FWRWZUX2lIWUxjR3h0Y2hMSU12QU9PVy1FQ3VoR1lZS0NfczRkSWlXWFJUNFlsYV9mU01j?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "category": "物流",
-      "publishedAt": "2026-12-22T07:18:10.000Z"
-    },
-    {
-      "id": "be83b6aee3ea17d3",
-      "title": "RTC食品市場―2026年～2032年の世界市場予測",
-      "description": "アットプレスが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95bEhoSTZqSk00ZHhBQlQ3X3VkXzJ0OGdfdFB1eXpkSndmX09XSGM0NnZ3YWUzcDZOSGt5QlVLS0NELTRpMldmZHlwNE1TTDg?oc=5",
-      "source": "アットプレス",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-22T07:18:00.000Z"
     }
   ]
 }
