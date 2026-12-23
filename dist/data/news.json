@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-22T19:17:44.618Z",
+  "updatedAt": "2026-12-23T00:28:02.752Z",
   "articles": [
+    {
+      "id": "1b298151c5fc49c0",
+      "title": "Beyondge M&Aパートナーズ、トラック運送業界のM&Aレポート公開",
+      "description": "Dellows Newsが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4X0NYVDlBZXFSRWItSjJtSnRrd25IZ3NqOW5VbFU1LTI1bEFwSTh5enRRV2VfT0FHMWZGMmxZRDk2Y1pLR3NZ?oc=5",
+      "source": "Dellows News",
+      "category": "法令・行政",
+      "publishedAt": "2026-12-23T00:00:02.000Z"
+    },
+    {
+      "id": "d4b2888eeca87fb7",
+      "title": "ヤマト運輸の2026～2027年の年末年始、荷物の配送に遅れが生じる可能性。宅急便当日配送サービスで荷受け一時停止・締切時間変更の営業所あり（ネットショップ担当者フォーラム）",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SlBQQmNTcFdxN1ZqWVJydzVEUWhVZWJRaGhiSi02a09NTHB0NTB4SkxWeUtZamZBR2tnN2p6Ql9OeWpuTm9WbTA5Vi1hbHJSbjJVS1VKX3dtMWY0SjEteWR6UmFoTzh6VjV1aFVCUDNSNFY4QVdFejhLRXZ2bkE?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "物流",
+      "publishedAt": "2026-12-22T21:46:00.000Z"
+    },
+    {
+      "id": "d67f4727115802c8",
+      "title": "T2と三菱地所、自動運転トラックによる物流施設のランプウェイ走行に国内で初めて成功 - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfbHdvOUY2aG11dEpzVFM3d045Z2ttVGVOeE40QkRKa29MQTBSeExYbHNlWnQzOER4WHFERDFQbWJCLXBaX0NYMUZFYw?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-22T21:00:35.000Z"
+    },
+    {
+      "id": "7a7033c352989527",
+      "title": "アライプロバンスが千葉・芝山町で1632㎡の物流倉庫取得、全面的にリノベーションし賃貸案件として展開へ - LOGI-BIZ online",
+      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qVjBBS24xQmR5TlhDUXhtOHdnU056c3hxLTJvVWNFR1hQWGlxTndLX1cweURTY3ZPZ3UwQjNwNE9IN1p0YlZaZ2h6Yw?oc=5",
+      "source": "LOGI-BIZ online",
+      "category": "物流",
+      "publishedAt": "2026-12-22T21:00:12.000Z"
+    },
+    {
+      "id": "db7a17c5f7e4b101",
+      "title": "三井不動産、台湾で初の物流施設に参画 自動倉庫を共用する「OMEGA」を2030年稼働へ",
+      "description": "ビジネス+ITが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aZFNIQllDV0d0ZFpNUGN0REFQczJyTGtoeWEyVkZXSE1RT1JndlAwclFBWks5MXJTQlR4LWJLNjdNV2licVBoSWhDdzhfa3BqcmhF?oc=5",
+      "source": "ビジネス+IT",
+      "category": "物流",
+      "publishedAt": "2026-12-22T20:47:00.000Z"
+    },
     {
       "id": "ba2d6cffa4829104",
       "title": "タンクローリーで高齢女性をひき逃げし、死亡させた疑い トラック運転手を逮捕 容疑を否認",
@@ -18,6 +63,15 @@
       "source": "カナロコ",
       "category": "道路・交通",
       "publishedAt": "2026-12-22T13:00:00.000Z"
+    },
+    {
+      "id": "3ca751fd0fb6782d",
+      "title": "日硝ハイウエー、アスリート採用へ物流現場公開",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5uRTRaaHdONTgxRDNqWUhodjc4SzlPZDBvYWNtaXFxU3Q1OHltQjNVSzJwNTRycXhsZlJYckMzdXVvZ1Mybi12LW1n?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-22T12:53:41.000Z"
     },
     {
       "id": "e3ed5a7ab2781731",
@@ -56,6 +110,15 @@
       "publishedAt": "2026-12-22T10:31:55.000Z"
     },
     {
+      "id": "9c21212ef7411725",
+      "title": "都心は0.5度 冬至の関東、路面凍結でスリップ事故多発 千葉で車炎上 都内でトラック横転 日光で外国人「車が滑るのが怖い」",
+      "description": "ｄメニューニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqV3hhQXhySHd6VkhoanQxYXpyZU9rVDJQOHk5SmRxa0FBLS1TSnVVMUpWNmpQempsZXlKb0FLLXpZVk9xVmRkWGxXZVhmNmdtSUtQWERfaGQwWDhkY3RlQzlRc2trbklpenBlNXhtaw?oc=5",
+      "source": "ｄメニューニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-22T10:11:00.000Z"
+    },
+    {
       "id": "d77964f4cca82246",
       "title": "ドライバー 自己都合が一転「退職勧奨」申し立て",
       "description": "物流ウィークリーが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -92,13 +155,22 @@
       "publishedAt": "2026-12-22T10:04:00.000Z"
     },
     {
-      "id": "2325b584d9fdd253",
-      "title": "スリップ事故相次ぐ…死亡事故も 栃木・那須塩原市で軽トラックが衝突し62歳男性死亡 神奈川県内では少なくとも40件、茨城では57件確認（TBS NEWS DIG Powered by JNN）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kQ3dZeVZyRGxwUkJMbDlycGJxeTFieFhFQUZWRzl5d1BlVi14REVGdmlIOUV5aHJjQ01BUkFFdjVoa1hQQ0xkQXVVOWxVOXVhTVgtRmJVcWxHSmU4aEJ0NC1tbWx6ejRpX1djOGJFaVhPRktuZndSUFVJc0wxUVk?oc=5",
-      "source": "Yahoo!ニュース",
+      "id": "381d491f0cdb3200",
+      "title": "横須賀の県道 停車中のトラックに衝突、ミニバイクの女性死亡",
+      "description": "カナロコが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYWpLcHlyYnF3UEdKREdDcF9mLXFrYzl0OEdzdk40RGJ4b05aX3pkakdldndBZXZKWFVnVmlhX2pNNVZGRV83XzFPaGc5VE9JM0VtX2Vjc2NLX1M2RTZrM3k1WjFLMTM5UU5ONlRn?oc=5",
+      "source": "カナロコ",
       "category": "安全・事故",
-      "publishedAt": "2026-12-22T09:14:34.000Z"
+      "publishedAt": "2026-12-22T09:50:00.000Z"
+    },
+    {
+      "id": "917dd6cbb54363c8",
+      "title": "スリップ事故相次ぐ…死亡事故も 栃木・那須塩原市で軽トラックが衝突し62歳男性死亡 神奈川県内では少なくとも40件、茨城では57件確認",
+      "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2TlBMWnRhTGFiZ0ZMdnVFUkFtUWMxQUk5UExOSkwzRnFXUXQ0SXk3VWFmamFUOGxJVnM2UHFhbkd2NjRhaUgzTEhjWEZUeGdpVGtGcVJDdw?oc=5",
+      "source": "TBS NEWS DIG",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-22T09:18:42.000Z"
     },
     {
       "id": "753c729fb25f5a23",
@@ -128,13 +200,13 @@
       "publishedAt": "2026-12-22T07:57:43.000Z"
     },
     {
-      "id": "8b79988a820ad5ee",
-      "title": "山九／2027年4月に大規模組織改編、海外事業の推進体制と営業機能を強化",
+      "id": "e4196010b7dde73c",
+      "title": "東急不動産 物流施設開発戦略2026｜冷凍冷蔵対応の物流施設6件2027～2028年に竣工へ",
       "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyWE1zd1FnazI0V1Q5MHNIOW1qNjlkVVc3R1F5WWlhU3dNdUllV0FvSU1IVC0xS0s4RWFyTHctZ2RmcG5GaEVVRE90TzV3Um1iZlJ3aA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CRDRKNFpTWExFdmgtbXQ2V3UzR3FWRWZUX2lIWUxjR3h0Y2hMSU12QU9PVy1FQ3VoR1lZS0NfczRkSWlXWFJUNFlsYV9mU01j?oc=5",
       "source": "物流ニュースのLNEWS",
       "category": "物流",
-      "publishedAt": "2026-12-22T07:23:53.000Z"
+      "publishedAt": "2026-12-22T07:18:10.000Z"
     },
     {
       "id": "be83b6aee3ea17d3",
@@ -171,6 +243,15 @@
       "source": "神戸新聞",
       "category": "安全・事故",
       "publishedAt": "2026-12-22T07:11:15.000Z"
+    },
+    {
+      "id": "6d5b4b79c9e69780",
+      "title": "ロジスティード／西川和宏副社長が2027年4月1日付で社長に昇格、中谷康夫社長は会長に",
+      "description": "物流ニュースのLNEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZUlRUUnhKNktwRC1TZTV4b1JsbVpsN1U2cUp0Y29NbHdfZEpycVg4SjVsUmltd3JRUXg1UDJnbkp2YlJuMjQwRlY1Q215SF8xbnRuMQ?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "category": "物流",
+      "publishedAt": "2026-12-22T07:03:51.000Z"
     },
     {
       "id": "4e33c4c2ac5ec7cb",
@@ -254,13 +335,13 @@
       "publishedAt": "2026-12-22T05:30:00.000Z"
     },
     {
-      "id": "fcd82bde42397231",
-      "title": "韓国起亜、ＣＥＳで新物流ロボット公開…人型ロボット「アトラス」も製造業から物流へ（ハンギョレ新聞）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55R0FYcERvZzM3OS1adERfYXVaQXd5WGpzZFROVzZ3NDJIN0hqYXNtQkdJcTRpU3J4VU1VbzdLa3RsejU5cTVzU2U4SHFObWFNRTNTWkdnOE41dHhMM0Y2OFF0aEdCTjl4OVlILUR0RTVmRWJ3dG45UzNqTXR4d3M?oc=5",
-      "source": "Yahoo!ニュース",
+      "id": "8ec5c6deeb9f58c0",
+      "title": "アライプロバンス、成田空港近くに冷蔵物流拠点",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZakxtMWV1Z01ySy1sbjA3Vl9LM1VXUmtVaG9BdUVkZEU5NlNPZlIxWS1mS3doM3NfR092MWw1RjgwX3Zqc0dLTURn?oc=5",
+      "source": "LOGISTICS TODAY",
       "category": "物流",
-      "publishedAt": "2026-12-22T05:23:51.000Z"
+      "publishedAt": "2026-12-22T04:04:56.000Z"
     },
     {
       "id": "9803fcc1668f7c44",
@@ -324,15 +405,6 @@
       "source": "Howl.link",
       "category": "安全・事故",
       "publishedAt": "2026-12-22T02:47:07.000Z"
-    },
-    {
-      "id": "9d054e72ec1d045e",
-      "title": "【事故】首都高 湾岸線 磯子区内で接触事故 杉田付近の西行(幸浦方面)で、一部2車線規制「現地の様子が明らかに」渋滞状況は？ケガ人はいるのか？",
-      "description": "Howl.linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Wb1IwWWNDcURGdi1OYlNLMW55RFh3ZUd6d21JbkZEVktSS2Y2dThDS0hxSFlCMUxkRC1V?oc=5",
-      "source": "Howl.link",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-22T02:41:22.000Z"
     },
     {
       "id": "7177164ce53f1eca",
@@ -434,15 +506,6 @@
       "publishedAt": "2026-12-21T23:30:08.000Z"
     },
     {
-      "id": "d4b2888eeca87fb7",
-      "title": "ヤマト運輸の2026～2027年の年末年始、荷物の配送に遅れが生じる可能性。宅急便当日配送サービスで荷受け一時停止・締切時間変更の営業所あり（ネットショップ担当者フォーラム）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SlBQQmNTcFdxN1ZqWVJydzVEUWhVZWJRaGhiSi02a09NTHB0NTB4SkxWeUtZamZBR2tnN2p6Ql9OeWpuTm9WbTA5Vi1hbHJSbjJVS1VKX3dtMWY0SjEteWR6UmFoTzh6VjV1aFVCUDNSNFY4QVdFejhLRXZ2bkE?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "物流",
-      "publishedAt": "2026-12-21T23:30:00.000Z"
-    },
-    {
       "id": "fc00ffca43d2df61",
       "title": "【藤塚橋通り】藤塚橋でトラック事故 一部通行止め続く（22日08:00現在）",
       "description": "千葉テレビ放送株式会社が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -468,6 +531,15 @@
       "source": "LOGISTICS TODAY",
       "category": "物流",
       "publishedAt": "2026-12-21T22:57:50.000Z"
+    },
+    {
+      "id": "74bef9142cd0e967",
+      "title": "澁澤倉庫---1Qは増収・2ケタ増益、物流事業・不動産事業ともに増収増益を達成",
+      "description": "TradingViewが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nakNvOVVCWHhodDVsNmJtcU1URkVLX2NQQldPbVJERGlZZGZkbnBhbHBweWJZVjRSZEF2NjZpcjlRTUQydm96cVdESWRSX1VwZkhtWGZNSS1oc0NkejdIampibEg?oc=5",
+      "source": "TradingView",
+      "category": "物流",
+      "publishedAt": "2026-12-21T22:46:00.000Z"
     },
     {
       "id": "840eb66ea0ef9a41",
@@ -648,78 +720,6 @@
       "source": "千葉テレビ放送株式会社",
       "category": "安全・事故",
       "publishedAt": "2026-12-21T13:12:36.000Z"
-    },
-    {
-      "id": "298a2872d1f4d7b4",
-      "title": "物流の「離陸期」探る、2月にPIシンポ",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QZ1FfSlFOb2dGWWNXRldWOXBSS2pMTkUtNUZZblBEVVJ6TFZScUZUMC1UTjNpWFg2a2pzckFPS1U2eWNRLWxVSU53?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "物流",
-      "publishedAt": "2026-12-21T12:55:37.000Z"
-    },
-    {
-      "id": "48e703cbcc637db9",
-      "title": "相模原で大型トラック荷台から「煙が出ている」 国道が一時通行止め",
-      "description": "カナロコが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9McWEzVjlTX1JOSjUwNmtDdmJzQ3ZUSU8tSk9TZTF1YllGeHFZOC12VXZjQmZaZlJmTXptWTliMnI2WTJhZl9qR3ZTSnZmRmR4VTd6eGs5ajg4aGpoY2VxWURkOHJSNk5FdU8xSWJR?oc=5",
-      "source": "カナロコ",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T12:50:00.000Z"
-    },
-    {
-      "id": "d456c17c8064f7f7",
-      "title": "トンネル内でトラックから出火 39人が体調不良訴え 山口・防府（朝日新聞）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQmNtVzVIVkxOZTJpNDFjalZyZlVlVS1RaTBoVEtuRm9VRkdmSTFvOGx3T292T3FUSkpFYzhRVWtKbVUwaWx0ZmEtNVNkdjg5NndlanBHbEx2cU9lYVhvSEl4Mmh3Wk9jcWtnWkpBSE1Sd2VlV3ZPaVNpOXlaQTA?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T12:30:00.000Z"
-    },
-    {
-      "id": "21756725d7c706c5",
-      "title": "国道でトラックと正面衝突する事故で発覚 酒気帯び運転の疑い 乗用車を運転していた自称・会社員の50歳男を現行犯逮捕《新潟》",
-      "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YSHNvWXI5ZEN4UGxoTnZ1MDFGVzRrdTczUjJYaHVhSDh5aV9YVTNhNEFhTndLdlRvOEtiNEJLVEdkQk9rQWdSVTBwb1diVGlCYThKbm10eVAyRVF2d3V1b0hubUIzU2VkSk4xQzh3?oc=5",
-      "source": "au Webポータル",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T11:17:11.000Z"
-    },
-    {
-      "id": "17d3d8edb33b893a",
-      "title": "国道でトラックと正面衝突する事故で発覚 酒気帯び運転の疑い 乗用車を運転していた自称・会社員の50歳男を現行犯逮捕《新潟》（2026年12月21日掲載）｜TeNY NEWS NNN",
-      "description": "日テレNEWS NNNが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTIzVWRZZjgxWkU5UFBtVDA4bHJzR0p2WjlPUl9IZXpBY1lYYXk4WGllQ1lYZjh5cWdERVNXTTNNc29GczhMZ2lGRnc4UjNtWERyNlp2WWxSTnJWM19DZy1JTDkydXBMaXo3VEE5MWk3ZHA4MFQ5RS00ZjZJSldBa2RmYjZiaWZI?oc=5",
-      "source": "日テレNEWS NNN",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T11:15:00.000Z"
-    },
-    {
-      "id": "38c9438c40d53ca2",
-      "title": "すり抜けた後にオートバイが転倒、トラックにはねられた男性が死亡",
-      "description": "京都新聞デジタルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vNGtTemdxR3cxNktRSElld0JTVDZ3amFyaW1sMWNNcTd6ODE2MkRyaVhBWGptWUdmQ2NUMm1WbG9PLVFRQzhrWnB5NzFPVmR3UkVWVWNyblo?oc=5",
-      "source": "京都新聞デジタル",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T11:00:00.000Z"
-    },
-    {
-      "id": "73c91ffd5024e332",
-      "title": "トンネル火災で煙充満、約60人が体調不良 39人搬送 トラック荷台から出火か 通行止め続く 山口・防府市",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YU0xjMUg0RjVBaU5oVzMtdjVTUzZVczdjRE8zNW1UVnZtemhxWkpTajBYY1VhOHBQcWVjbVloU2JyZ1k1M0tLbHFxQWRISTg5Z012aVVvS01UNGZtWjhIVEFDZjkzTE5XdWFUQkEzaFR2eUYzcEVnOWNGb1ZYOUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-21T10:50:33.000Z"
-    },
-    {
-      "id": "931e8b41eacd94c5",
-      "title": "相模線海老名踏切、大型トラックのトレーラー部分外れる 一時運転見合わせ",
-      "description": "カナロコが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nU05xa2xlRi12TGZUTFhuVTRONVpQMzNFLWY3ZjZ3aXE1U05SN0FvOE1vNzJDeFhuNHFBbFhycFFlT2F4dWE5M1o4YzhhMGhUbDZiODd5eWR6eUMzcmlSYi1Ud3MzR3J2cUVCdVR3?oc=5",
-      "source": "カナロコ",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-21T10:40:00.000Z"
     }
   ]
 }
