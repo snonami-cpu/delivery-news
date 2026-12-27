@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27T14:32:43.505Z",
+  "updatedAt": "2026-12-27T19:44:21.093Z",
   "articles": [
+    {
+      "id": "7100b5b5aaac2d50",
+      "title": "物流・自動車局27年度予算案 物流関係、当初予算を大幅拡充 | ロジスティクス | ニュース",
+      "description": "Daily Cargo電子版が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rRS1uR3ZLcGlPekdkMnZILUk3ZUs1a0wtd3VUMmMwWVZoRm1JOVIwMXI3Y3VtTEdxdm5rcjloVE1lSTloa0dWcVlGZWVGczFwZ29JQjJlaFl3WnlEUzc3RW9nR1NHZk1GMUE?oc=5",
+      "source": "Daily Cargo電子版",
+      "category": "物流",
+      "publishedAt": "2026-12-27T16:05:09.000Z"
+    },
     {
       "id": "2560816e5b0f81d1",
       "title": "新湾岸道路、千葉北西連絡道路に高まる期待 アクセス、物流機能向上 産業集積広がる可能性も 千葉県内道路と経済の関連 ちばぎん総研調査（千葉日報オンライン）",
@@ -27,15 +36,6 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-27T09:10:51.000Z"
-    },
-    {
-      "id": "b5dc2b7cc0955a4d",
-      "title": "山陽自動車道で大型トラックがガードレールに衝突、道路下のため池に転落…運転席は水没し会社員死亡（読売新聞オンライン）",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNm5oZWt2QWluZzdYVU1pdzBGY2kyWkhDSmJxbWtpQXpIazlDbnV0QVhuYWJTSEtkVFNxRXluZW11aXBST0tibUxRODBENlB2MDZOQWcxek9VU2R3NENsc1NEMFJ1SDV5RWxaWEJIMWVicy1HdGhSM2ZiZkdNQTg?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-27T03:06:29.000Z"
     },
     {
       "id": "3b4d4a593b9d1371",
@@ -81,6 +81,15 @@
       "source": "山口新聞 電子版",
       "category": "道路・交通",
       "publishedAt": "2026-12-26T21:00:00.000Z"
+    },
+    {
+      "id": "0dd321825847f666",
+      "title": "山口：大型トラック ため池に転落 山陽道、運転手死亡：地域ニュース",
+      "description": "読売新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1meEQ1blo5YjZCTGZrdnJ6a0hLYmU0eGtBbzF3SWRRVHZ3TlZCdmZZMkttb2Mxd2RQdWhVNE90cXBaV0RrY3BSTWVQN3lmbGN1UFlsLTg3by1kQ0EtamdEcFFyelRlVFk3b1pWeXVCVDlxUkJqUHc?oc=5",
+      "source": "読売新聞",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-26T20:00:00.000Z"
     },
     {
       "id": "a0f2a108f408fac5",
@@ -362,15 +371,6 @@
       "publishedAt": "2026-12-25T23:42:00.000Z"
     },
     {
-      "id": "2debf129f9680305",
-      "title": "大型トラックが高速道のガードレールを突き破って池に転落、運転手が死亡～山陽道下り防府東IC～山口南ICが通行止め",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnFEa25kTDgwd29TRFN0MG1iRWxYNlBWcHdOMjBuQUlDZkJrT3Y1VVN1NTg3b0cyRUlueFhhNFJtTjF6ajRETHZnaU1hT1RsYm5UaDNUbUJEck1BSUxkeTUtUWxmcmZqbFhDR2ZNeUhfMExFN19kZEVyMmE5MURxRzdiUDNfZmk4ZEwzQ3lB?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "道路・交通",
-      "publishedAt": "2026-12-25T23:30:43.000Z"
-    },
-    {
       "id": "27399c8eb9617843",
       "title": "路線バスとトラックが衝突9人けが 路線バスが対向車線にはみ出したか 栃木・益子町（TBS NEWS DIG Powered by JNN）",
       "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -443,6 +443,15 @@
       "publishedAt": "2026-12-25T22:18:53.000Z"
     },
     {
+      "id": "da7bd629a3422bf3",
+      "title": "幹線物流の水素化、車両と充てん網を一体整備",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xR0dFb3dsLU9oLVZXR3hHbmlya0FkSjUxSWJQUFhRM1VqcmZuSmpYZWxFRWN5WXJnZUdlRGZTak1HS01IMGpqZzd3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "物流",
+      "publishedAt": "2026-12-25T22:18:53.000Z"
+    },
+    {
       "id": "d416efeb650ab33a",
       "title": "Hacobu、配車管理への配送依頼書の転記不要",
       "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -456,15 +465,6 @@
       "title": "AIロボ1000万台構想、物流で先行導入",
       "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kYzZnb1hQa01FdUVUTEFPLTRLZEYycTdqZDFzeUF2RFNJeFE5ZmVMMEEyZU1BaHhHTXAzVDZGYlMtZE1SdHc4TFd3?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "物流",
-      "publishedAt": "2026-12-25T22:18:53.000Z"
-    },
-    {
-      "id": "da7bd629a3422bf3",
-      "title": "幹線物流の水素化、車両と充てん網を一体整備",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xR0dFb3dsLU9oLVZXR3hHbmlya0FkSjUxSWJQUFhRM1VqcmZuSmpYZWxFRWN5WXJnZUdlRGZTak1HS01IMGpqZzd3?oc=5",
       "source": "LOGISTICS TODAY",
       "category": "物流",
       "publishedAt": "2026-12-25T22:18:53.000Z"
