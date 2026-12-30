@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T15:05:52.420Z",
+  "updatedAt": "2026-12-30T21:20:53.411Z",
   "articles": [
+    {
+      "id": "d9ba1a895627d369",
+      "title": "ECのミカタ通信 vol.26 ［特集］2030年物流クライシスに備える具体的処方箋",
+      "description": "ECのミカタが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40TjdVNDlJaGtvS0pEN2g5V0o5R2tVNW90c3hHd1h0aFNCTG93VnFtNi1EbE16OWs5NUotQm4welVlWlM1RUxoTExVSk9kZmlrbWMzMER1ZmJmZ3ROMHJqT3lRX2tQcVpsalVVX0V5NWVNT2pzeHA2aHMtRjQ?oc=5",
+      "source": "ECのミカタ",
+      "category": "物流",
+      "publishedAt": "2026-12-30T16:21:56.000Z"
+    },
     {
       "id": "c87ff7533103d230",
       "title": "9人乗り以上の乗用車は、2027年6月末までラソン・ホアリエン高速道路の利用が禁止される。",
@@ -155,6 +164,15 @@
       "publishedAt": "2026-12-29T14:03:30.000Z"
     },
     {
+      "id": "656f557cdac1b6cc",
+      "title": "【事故・火事】新東名高速 新富士IC～駿河湾沼津SA付近で車両火災・事故が発生「現地の様子が明らかに」渋滞状況は？ケガ人はいるのか？",
+      "description": "Howl.Linkが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVTE1LM05tVExjZk9kNzhsSjF2azQtMGV0blB4dkhOWXl5emVDbVhVcWJFMWFlYzBIazVn?oc=5",
+      "source": "Howl.Link",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-29T13:39:36.000Z"
+    },
+    {
       "id": "fffabe8eff36d67b",
       "title": "ナイジェリアでトラック事故が発生し、少なくとも41人が死亡。",
       "description": "Vietnam.vnが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -164,6 +182,15 @@
       "publishedAt": "2026-12-29T12:36:16.000Z"
     },
     {
+      "id": "e9b6f6f87015854d",
+      "title": "高速道路「予防的通行止め」 大雪予想 交通機関に影響",
+      "description": "ABEMAが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRaGI5b2ZoaWZFWU5qT0RIcXVpRk5wZG9XWGdqcE9OTTh1cDhIN2NWNjN3d0ZSNWlvbXgyRnk3UXl0bklmblpmVEwwZDRVcFZkVVRBcVRpa1dQWm8?oc=5",
+      "source": "ABEMA",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-29T12:25:34.000Z"
+    },
+    {
       "id": "6d01ed1b9c2bd3a9",
       "title": "ナイジェリアで発生した交通事故で、41人が死亡、71人が負傷した。",
       "description": "Vietnam.vnが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -171,6 +198,15 @@
       "source": "Vietnam.vn",
       "category": "安全・事故",
       "publishedAt": "2026-12-29T12:16:54.000Z"
+    },
+    {
+      "id": "890f7173625d47ad",
+      "title": "沼津市・国道１号での3台関連事故 乗用車の運転手の男（49）を酒気帯びなどで逮捕 2人が重軽傷で現場は約8時間通行止め",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GdjVuTWllX1RlUE9ROV9aeGJMNkNnWnhOY0R6N2JYU0syYWZleE1XX0Q0T3p5WmZTaE9lalZoYldUSDJFYWVBb0lnaEVoSTNkQUdNZlU5enJ0SnFmU3lKNV94UklobkpZV20taEZRMDFHZ1lSTm9hSXRmZWM3RzQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-29T12:06:01.000Z"
     },
     {
       "id": "4a5576edb5f71c23",
@@ -290,11 +326,20 @@
       "publishedAt": "2026-12-29T08:28:03.000Z"
     },
     {
-      "id": "a2f8555c183a68e8",
-      "title": "高松市の踏切でJRの特急とトラックが衝突 ダイヤ乱れ帰省にも影響 [香川県]",
-      "description": "朝日新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53cE1QWkdQQ0dSZmI2dV9odlItemtDbUR6MkRlLWpHN1pfQXd5TlBOZTFvSU1OaFpUVHlub2hQdHdjU3ZaWHQ3SlR2S21RUU9JXzhkczM3cHN2cm90ajNTZ3dNNWdDUU0?oc=5",
-      "source": "朝日新聞",
+      "id": "8fea58c5a06aa411",
+      "title": "台湾のCruise10、物流向けEVの新たな開発成果を発表",
+      "description": "時事ドットコムが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NSFB5QVlMVlJqdGk0R2pCakhCYnRxb09zcmU4R3RfdU1xR2ZwRlZaRHBTOUh3dXVoN19BblJrMDJUWlVSSjZPMHRwd0RPSUszZWNobkctNWtQMGRU?oc=5",
+      "source": "時事ドットコム",
+      "category": "物流",
+      "publishedAt": "2026-12-29T08:21:00.000Z"
+    },
+    {
+      "id": "a00be2aec3938c76",
+      "title": "高松市の踏切でJRの特急とトラックが衝突 ダイヤ乱れ帰省にも影響（朝日新聞）",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOVXBraVdKRkdIMjNQNTNxd09QbzM3c2pYa0JxRXpoOTZCZmNBWXJIMG9rNWZ3MW01djVacjk3LWdleVg3WVduTHFQaENta1RQSUExMHpyLVJJRHBoS3lyOFUteWF4MzlsZnNoX1BwclZlckxtQWRvQy14UTlLLXc?oc=5",
+      "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-29T07:23:23.000Z"
     },
@@ -324,15 +369,6 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-29T06:13:10.000Z"
-    },
-    {
-      "id": "4ea7045b3fb9ba17",
-      "title": "台湾のChunghwa Post（中華郵政）、2026年の利益は107億台湾ドル（約530億円）の見通し 従業員賞与は最大4.4カ月分へ",
-      "description": "BigGo ファイナンスが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52M21MR1JpSzhmVmdZNVZSOS02bXBiRUNRaVEweXUtcXRPRHd3Z0ZHT0VCaGo5VlZwaFRLREYxTHhxQXo1RTh0UlcwcGJqZHFoV2JqcWxUVXRVSHl3bnhDU0pobFc5VnBUaXRrNjdoUzlUb1Rm?oc=5",
-      "source": "BigGo ファイナンス",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-29T05:55:26.000Z"
     },
     {
       "id": "a69cc6d73f0de073",
@@ -452,10 +488,19 @@
       "publishedAt": "2026-12-29T03:18:56.000Z"
     },
     {
-      "id": "6a29f82962de9007",
+      "id": "7d7f2c5087b65fa7",
+      "title": "乗用車やトラックなど4台絡む事故 60代くらいの男性が病院で死亡 ほかにも男女3人がけが 千葉市美浜区",
+      "description": "TBS NEWS DIGが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PNDJUeHRoMUpWN2RBaUMwUHdxLVZVcVhBVU9zMi0xMFZZaWZxSjRJY0kyTk1MaGlQLWdFWnU1cV8xYUQ4S08waEd4bnZQNkg5dGJSa1hCREVCUjZWOVJz?oc=5",
+      "source": "TBS NEWS DIG",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-29T03:17:00.000Z"
+    },
+    {
+      "id": "07a5de9df0b6d771",
       "title": "トラックや乗用車など4台が事故 1人死亡3人けが（ABEMA TIMES）",
       "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2RtcWJ3WHViaG94OVJuRHNnLUp0R3RqQTVFZFplNVl1MFUxUUJXMnpISUlNamZxclowX0Zac3JLVFAwOF8wVVZLZm9YNmtnODdkalFUbGRzZEdtNTNBcHk4ejQ1c1huQlM3THF6OXVsdjlKWUVvX19rVG5FNEpsUXlCRmNkZjBFMFE5Zm5B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GWWVTRDFFdEJLUW1yTURmeTFrdDV4Qzlhb2tQZlJWeFJScF80cHg2T0wyWi1saERJeDRLY3VLTlZpZlRHcUpBMUZHS2tlT2JNSVBFTVVreEgzaGFWZUxOVWdnc1pocU56ekxGbTF2RkNaSmcxby1VeEpqcWhJWEU?oc=5",
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-29T03:12:16.000Z"
@@ -471,7 +516,7 @@
     },
     {
       "id": "6db9deabc3e9816d",
-      "title": "トラックや乗用車など4台絡む事故 1人心肺停止 千葉・美浜区",
+      "title": "千葉1人死亡多重事故でアルコール検出 追突女性 - 【アベマ厳選】注目の最新&独自ニュースをチェック! - 厳選 (ニュース) | 無料動画・見逃し配信を見るなら",
       "description": "ABEMAが配信した最新記事です。詳しい内容は記事元でご確認ください。",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04MGtON0xCcTBUZjNXZ3drT000WF9RQXp5clN0U0ZmMTB1TkhnVzhKNHRyYTFtTENwNDFDb1BGaW45OEZtdHZvMHFjVlo0M3JJdmhtYWp2d1pPVEk?oc=5",
       "source": "ABEMA",
@@ -522,15 +567,6 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-28T23:45:31.000Z"
-    },
-    {
-      "id": "2b573ae05aa0bdf6",
-      "title": "乗用車やトラックなど4台絡む事故 60代くらいの男性が病院で死亡 ほかにも男女3人がけが 千葉市美浜区",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fbWZzUlFEUGQtejVBcHQ3eG5uZXg3TEZhVWFHN21Uam04MHFBWk5LUjdreldrVTdCalVXMG9hQm9lcXBmX0tRUG5wTllkazNtTEZyUFhOREVmTXFjRGVWZ1NxenB0M0RvV3hKSjFxcHNRLWFQR0tlRW1CcFd1bk0?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-28T23:44:00.000Z"
     },
     {
       "id": "b7ae33ab4b47a204",
@@ -684,42 +720,6 @@
       "source": "Howl.Link",
       "category": "道路・交通",
       "publishedAt": "2026-12-28T18:48:11.000Z"
-    },
-    {
-      "id": "7d3ce8545e148349",
-      "title": "国土交通省／レベル4自動運転の国際基準を国内導入「運転席なし車両」の保安基準も整備",
-      "description": "トラックニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PaEhBODhoVER0d3FxVm1HaDFrWWlRM3pHWjc5aFdDTTJ5RnZjTGpPNURjakNYTHdpeXVyWm9GOENUMUV2WjlNX1ZXTFVncV8wVzd5UA?oc=5",
-      "source": "トラックニュース",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-28T09:15:00.000Z"
-    },
-    {
-      "id": "5e0d968e0af8d058",
-      "title": "物流施設開発など手掛けるGLRインベストメント、アジア基盤のPEファンド・ヒルハウスと資本提携発表 - LOGI-BIZ online",
-      "description": "LOGI-BIZ onlineが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iZ1U5UERZU29STG1mZGNMQkJveXk2NXhfZllzdUNJeUlFRk9SVjFEQm9DUUptNDk1Wkp1N3l2eWdQS3FBaE5OdUZGdw?oc=5",
-      "source": "LOGI-BIZ online",
-      "category": "物流",
-      "publishedAt": "2026-12-28T08:59:14.000Z"
-    },
-    {
-      "id": "9879704c09970f7e",
-      "title": "「社長1人に頼らない組織」へ。6人の課長がNo.2機能を分散分担する運送会社の挑戦――No.2代行・育成の導入事例インタビュー動画シリーズを公開開始 | ドリエス・コンサルティング株式会社のプレスリリース",
-      "description": "PR TIMESが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YOVZGbWJpU3VfLWF0cXFUVS1sV2Jha0h6UkR0UTl3anpqb3g3MEVvWTg5ek9jVDZULXdka0FnemM1cVhYWVZnejEzM0pzREhaZExrSnlPSWVjWC1VUFFYcGtSb2pJVjJ4RUww?oc=5",
-      "source": "PR TIMES",
-      "category": "物流",
-      "publishedAt": "2026-12-28T08:20:45.000Z"
-    },
-    {
-      "id": "7ede46b8c0dac422",
-      "title": "日インドネシアコールドチェーン物流ワークショップを開催",
-      "description": "アセアンポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvODVCekZibUNhdHU0eDBMQW9wM3lwSTI3d1dzWVhhLW9qS0YwcGRINk5XMVFyV2tMUEdmWEsyWk9DX1pkWHNWazdRZFY5M1JCQVllV2g2Y3NUZw?oc=5",
-      "source": "アセアンポータル",
-      "category": "冷凍・冷蔵",
-      "publishedAt": "2026-12-28T08:04:45.000Z"
     }
   ]
 }
