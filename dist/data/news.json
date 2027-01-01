@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2027-01-01T16:44:05.656Z",
+  "updatedAt": "2027-01-01T22:44:10.358Z",
   "articles": [
     {
-      "id": "d8ffa64cfaef3255",
+      "id": "bce30668245410a7",
+      "title": "製配販の3氏、運賃増は積載率と納品時刻で吸収",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DZlF4M0VSMUtILWpwQUhmR0huUFBOMmZJbDlLTzNzWGp2VTVCa1FPLUdrTzU0TEJXaEZMd196M3FvUlVMYWRrMXNB?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "法令・行政",
+      "publishedAt": "2027-01-01T22:30:00.000Z"
+    },
+    {
+      "id": "c7de2746354eca6a",
+      "title": "適正原価、運賃収入7.6％増の前提",
+      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mLWRBMGFiQkticXM5VVZJVVZ5eXBHTW9OejF4TUJwc1FPLTE1OFZQMFYyZ09LZTl2NVNGSEwxajVhdE5oaUxNRDJB?oc=5",
+      "source": "LOGISTICS TODAY",
+      "category": "法令・行政",
+      "publishedAt": "2027-01-01T22:29:26.000Z"
+    },
+    {
+      "id": "824cff8eefa00f50",
       "title": "中国の山村が世界のキャビア産地に、米国・EU市場への輸出拡大",
       "description": "ニコニコニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rd2Mza2VnMzVTeGJHTlNuUm13YXVlaU9NZkNuRk05OTVwaWlkNDFTdTJRQm0xOGdLRnUtNWZIQzFheHZUY3I4X2VYdGVYUFMySVdDYXlHUnpTTTZEOVYxWjFnRm40aWgtN3VMb3VtQ1k5RnBlS1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93aUV5VmVUWlBvRllDc2pRSng2bHhtUzMzc2xSY1o5bjZ4NFZJTUZ3TzBLSTVnTEZBR05RbUpTSjdhUTZGTU1hZmFRZ1Q2ZjA3YlVBNg?oc=5",
       "source": "ニコニコニュース",
       "category": "冷凍・冷蔵",
       "publishedAt": "2027-01-01T13:00:22.000Z"
@@ -92,15 +110,6 @@
       "publishedAt": "2027-01-01T00:16:31.000Z"
     },
     {
-      "id": "d135210f58834f1b",
-      "title": "【年頭所感】 国交省・安部賢港湾局長、「選ばれる港湾」へ機能強化 物流の競争力と地域のにぎわいを創出",
-      "description": "ツーリズムメディアサービスが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lTDh4em80N0tEcU4wdDdLRFNtYUxNN250QXNscDN2M25fRzZORkFlYm84YUhKeTRTNHYyWFJLM2c5OFFwQUtUQXZ3?oc=5",
-      "source": "ツーリズムメディアサービス",
-      "category": "法令・行政",
-      "publishedAt": "2027-01-01T00:14:42.000Z"
-    },
-    {
       "id": "ba318abac034469b",
       "title": "【速報】瀬戸中央道 児島IC～坂出IC 二輪車通行止め 強風の影響【1日午前8時45分現在】",
       "description": "au Webポータルが配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -164,22 +173,13 @@
       "publishedAt": "2026-12-31T21:00:00.000Z"
     },
     {
-      "id": "bce30668245410a7",
-      "title": "製配販の3氏、運賃増は積載率と納品時刻で吸収",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DZlF4M0VSMUtILWpwQUhmR0huUFBOMmZJbDlLTzNzWGp2VTVCa1FPLUdrTzU0TEJXaEZMd196M3FvUlVMYWRrMXNB?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-31T20:27:05.000Z"
-    },
-    {
-      "id": "c7de2746354eca6a",
-      "title": "適正原価、運賃収入7.6％増の前提",
-      "description": "LOGISTICS TODAYが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mLWRBMGFiQkticXM5VVZJVVZ5eXBHTW9OejF4TUJwc1FPLTE1OFZQMFYyZ09LZTl2NVNGSEwxajVhdE5oaUxNRDJB?oc=5",
-      "source": "LOGISTICS TODAY",
-      "category": "法令・行政",
-      "publishedAt": "2026-12-31T20:27:04.000Z"
+      "id": "cc336363478a19e8",
+      "title": "エジプトで事故、３０人死亡 首都近郊、石油トラック",
+      "description": "山陽新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFMTMxVm5BM3IxVXR0M29vSFdmdzZoQU1YV0RVWldOTUw3RFlHejlKVjJ1VmROQUJRX1Q3b2UyMU9qajNzSEtPdFdyRWpyVjQ2dzBFcXRXLTdjVDRPZHgtQ3BoMGZHME82Q1ZocXo5WkpBTFZH?oc=5",
+      "source": "山陽新聞",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-31T20:27:06.000Z"
     },
     {
       "id": "e9a7a09b97846aea",
@@ -308,15 +308,6 @@
       "publishedAt": "2026-12-31T07:45:00.000Z"
     },
     {
-      "id": "714fb71ba3a89e12",
-      "title": "海運・物流の平均年収、商船三井は5年で1026万円から約1660万円に。日本郵船・川崎汽船も約6割アップ、ヤマト運輸や佐川急便は？ (LIMO)",
-      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXhIYmhYNlF5d0tYR2VmSmxuNXlmc1dfMEZGLVBtRzViOGItNXpfbTZwa1ZneVprQVgybmpUNXlaaHZ5NlJvaGt4S0hrV21UcE9GY29ORUF5eEN5blNMUnNJRGJ1QnBQM0lENHJEM05WeHpXMzlDek9uYmpJVGI0aWFhVi16NzZuTFE0VDdB?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "物流",
-      "publishedAt": "2026-12-31T07:45:00.000Z"
-    },
-    {
       "id": "13c249ebe5604d81",
       "title": "長崎税関年末特別警戒 人の往来や物流が増える年末を前に(4) | 【長崎】21市町いまコレ！",
       "description": "NCC長崎文化放送が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -432,6 +423,15 @@
       "source": "TBS NEWS DIG",
       "category": "安全・事故",
       "publishedAt": "2026-12-31T00:56:00.000Z"
+    },
+    {
+      "id": "1b7bc45616843017",
+      "title": "富士市の市道で軽トラックと衝突、歩いていた60代男性が死亡（静岡新聞DIGITAL）",
+      "description": "Yahoo!ニュースが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUHNVVG5sSVdGRzhxQW9VRlFrYlBiRlhMOUJ0Rm9iRWNPS1U2WEl6RE9jUmhVNDQyNFpVbVNKZUdINjZrcE1iaHM5aDM1cTh6d3BJT3J2TlkxeksySVBFUFJvWjVEeUxEWEhPLXNIdVgyN250LTRjZGJjbTlWV28?oc=5",
+      "source": "Yahoo!ニュース",
+      "category": "安全・事故",
+      "publishedAt": "2026-12-31T00:44:00.000Z"
     },
     {
       "id": "0c152043a5fafd97",
@@ -632,6 +632,15 @@
       "publishedAt": "2026-12-30T00:23:30.000Z"
     },
     {
+      "id": "efd4ed0b337462f8",
+      "title": "広島県内の高速道路、通行止めと冬用タイヤ装着情報",
+      "description": "47NEWSが配信した最新記事です。詳しい内容は記事元でご確認ください。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Nl9XcVhibDB0QncxTkpZTzRYa1NzNC1XVEUxeGVFQ3hweEZGdzdqSEhBQTV3cjJrOWJWdEhqeWFuc2gwRXhCMERTUQ?oc=5",
+      "source": "47NEWS",
+      "category": "道路・交通",
+      "publishedAt": "2026-12-30T00:00:00.000Z"
+    },
+    {
       "id": "e2a127ae879d97bf",
       "title": "踏切上で対向車が後進するのを待っていた宅配トラック、遮断機が下りて特急と衝突…５時間４０分の運転見合わせで帰省客ら６８００人に影響",
       "description": "読売新聞が配信した最新記事です。詳しい内容は記事元でご確認ください。",
@@ -711,15 +720,6 @@
       "source": "Yahoo!ニュース",
       "category": "安全・事故",
       "publishedAt": "2026-12-29T12:06:01.000Z"
-    },
-    {
-      "id": "4a5576edb5f71c23",
-      "title": "トラック事故で４１人死亡",
-      "description": "デーリー東北が配信した最新記事です。詳しい内容は記事元でご確認ください。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55Ny1DbDZXTGtsb2JPeVNLVGc3U1BqaG83NVN3WHhtYW85MWpqQkhlQ0JlcHRMdjFnR0YzendjRlhGeUpIUDkxWmJzZVgyeTNnT0xFcm9tZVJVeXNxbk1TSnFYR3p1Zw?oc=5",
-      "source": "デーリー東北",
-      "category": "安全・事故",
-      "publishedAt": "2026-12-29T12:03:10.000Z"
     }
   ]
 }
